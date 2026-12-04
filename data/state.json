@@ -10,30 +10,24 @@
   },
   "initialCapital": 10000,
   "cash": 3.51,
-  "equity": 10315.72,
+  "equity": 10313.17,
   "marketSession": "2026-12-03",
   "lastRun": {
-    "at": "2026-12-03T21:00:45.740Z",
-    "taipei": "2026/12/04（週五） 05:00",
-    "status": "ok",
+    "at": "2026-12-04T10:40:34.130Z",
+    "taipei": "2026/12/04（週五） 18:40",
+    "status": "skipped",
     "mode": "auto",
-    "reason": "已更新 2026-12-03 的模擬帳本。",
+    "reason": "今日（2026-12-04）行情尚未更新，最後交易日 2026-12-03，不開新倉。",
     "marketSession": "2026-12-03",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 5181,
+    "durationMs": 1153,
     "opened": [],
     "closed": [],
-    "scanned": 40,
+    "scanned": 0,
     "failed": []
   },
   "nextRuns": [
-    {
-      "at": "2026-12-03T21:15:00.000Z",
-      "taipei": "2026/12/04（週五） 05:15",
-      "label": "收盤後",
-      "id": "after"
-    },
     {
       "at": "2026-12-04T15:30:00.000Z",
       "taipei": "2026/12/04（週五） 23:30",
@@ -45,6 +39,12 @@
       "taipei": "2026/12/05（週六） 03:30",
       "label": "收盤前",
       "id": "preclose"
+    },
+    {
+      "at": "2026-12-04T21:15:00.000Z",
+      "taipei": "2026/12/05（週六） 05:15",
+      "label": "收盤後",
+      "id": "after"
     }
   ],
   "openPositions": [
@@ -70,7 +70,7 @@
         "新聞淨利多 +3"
       ],
       "lastPrice": 88.13,
-      "lastPriceTime": "2026-12-03T21:00:45.740Z",
+      "lastPriceTime": "2026-12-04T10:40:34.130Z",
       "daysHeld": 6
     },
     {
@@ -97,7 +97,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 40.41,
-      "lastPriceTime": "2026-12-03T21:00:45.740Z",
+      "lastPriceTime": "2026-12-04T10:40:34.130Z",
       "daysHeld": 4
     },
     {
@@ -122,8 +122,8 @@
         "強勢上漲 ≥5%",
         "新聞淨利多 +4"
       ],
-      "lastPrice": 48.04,
-      "lastPriceTime": "2026-12-03T21:00:45.740Z",
+      "lastPrice": 48.01,
+      "lastPriceTime": "2026-12-04T10:40:34.130Z",
       "daysHeld": 2
     }
   ],
@@ -793,6 +793,13 @@
       "taipei": "2026/12/04（週五） 05:00",
       "session": "2026-12-03",
       "equity": 10315.72,
+      "cash": 3.51
+    },
+    {
+      "t": "2026-12-04T10:40:34.130Z",
+      "taipei": "2026/12/04（週五） 18:40",
+      "session": "2026-12-03",
+      "equity": 10313.17,
       "cash": 3.51
     }
   ],
@@ -2437,8 +2444,8 @@
     "breakeven": 0,
     "winRate": 0.4117647058823529,
     "realizedPnl": 432.79,
-    "equity": 10315.72,
+    "equity": 10313.17,
     "cash": 3.51,
-    "totalReturn": 0.03157199999999993
+    "totalReturn": 0.031317000000000005
   }
 }
