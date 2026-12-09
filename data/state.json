@@ -13,20 +13,18 @@
   "equity": 10580.59,
   "marketSession": "2026-12-08",
   "lastRun": {
-    "at": "2026-12-09T04:12:45.341Z",
-    "taipei": "2026/12/09（週三） 12:12",
-    "status": "ok",
+    "at": "2026-12-09T05:51:25.927Z",
+    "taipei": "2026/12/09（週三） 13:51",
+    "status": "skipped",
     "mode": "auto",
-    "reason": "已更新 2026-12-08 的模擬帳本。",
+    "reason": "今日（2026-12-09）行情尚未更新，最後交易日 2026-12-08，不開新倉。",
     "marketSession": "2026-12-08",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 6071,
-    "opened": [
-      "FSLY"
-    ],
+    "durationMs": 1771,
+    "opened": [],
     "closed": [],
-    "scanned": 40,
+    "scanned": 0,
     "failed": []
   },
   "nextRuns": [
@@ -74,7 +72,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 40.42,
-      "lastPriceTime": "2026-12-09T04:12:45.341Z",
+      "lastPriceTime": "2026-12-09T05:51:25.927Z",
       "daysHeld": 7
     },
     {
@@ -100,7 +98,7 @@
         "新聞淨利多 +4"
       ],
       "lastPrice": 49.85,
-      "lastPriceTime": "2026-12-09T04:12:45.341Z",
+      "lastPriceTime": "2026-12-09T05:51:25.927Z",
       "daysHeld": 5
     },
     {
@@ -127,7 +125,7 @@
         "新聞淨利多 +2"
       ],
       "lastPrice": 20.81,
-      "lastPriceTime": "2026-12-09T04:12:45.341Z",
+      "lastPriceTime": "2026-12-09T05:51:25.927Z",
       "daysHeld": 1
     },
     {
@@ -154,7 +152,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 27.31,
-      "lastPriceTime": "2026-12-09T04:12:45.341Z",
+      "lastPriceTime": "2026-12-09T05:51:25.927Z",
       "daysHeld": 0
     },
     {
@@ -181,7 +179,7 @@
         "成交量偏高"
       ],
       "lastPrice": 20.67,
-      "lastPriceTime": "2026-12-09T04:12:45.341Z",
+      "lastPriceTime": "2026-12-09T05:51:25.927Z",
       "daysHeld": 0
     }
   ],
@@ -968,6 +966,13 @@
     {
       "t": "2026-12-09T04:12:45.341Z",
       "taipei": "2026/12/09（週三） 12:12",
+      "session": "2026-12-08",
+      "equity": 10580.59,
+      "cash": 2.96
+    },
+    {
+      "t": "2026-12-09T05:51:25.927Z",
+      "taipei": "2026/12/09（週三） 13:51",
       "session": "2026-12-08",
       "equity": 10580.59,
       "cash": 2.96
