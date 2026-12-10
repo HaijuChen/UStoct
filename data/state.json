@@ -9,40 +9,51 @@
     "currency": "USD"
   },
   "initialCapital": 10000,
-  "cash": 2.96,
-  "equity": 10580.59,
-  "marketSession": "2026-12-08",
+  "cash": 65.89,
+  "equity": 10441.09,
+  "marketSession": "2026-12-09",
   "lastRun": {
-    "at": "2026-12-09T05:51:25.927Z",
-    "taipei": "2026/12/09（週三） 13:51",
+    "at": "2026-12-10T05:53:11.744Z",
+    "taipei": "2026/12/10（週四） 13:53",
     "status": "skipped",
     "mode": "auto",
-    "reason": "今日（2026-12-09）行情尚未更新，最後交易日 2026-12-08，不開新倉。",
-    "marketSession": "2026-12-08",
+    "reason": "今日（2026-12-10）行情尚未更新，最後交易日 2026-12-09，不開新倉。",
+    "marketSession": "2026-12-09",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 1771,
+    "durationMs": 1320,
     "opened": [],
-    "closed": [],
+    "closed": [
+      {
+        "symbol": "BLSH",
+        "reason": "target",
+        "pnl": 3.02
+      },
+      {
+        "symbol": "FSLY",
+        "reason": "stop",
+        "pnl": -0.72
+      }
+    ],
     "scanned": 0,
     "failed": []
   },
   "nextRuns": [
     {
-      "at": "2026-12-09T15:30:00.000Z",
-      "taipei": "2026/12/09（週三） 23:30",
+      "at": "2026-12-10T15:30:00.000Z",
+      "taipei": "2026/12/10（週四） 23:30",
       "label": "開盤後",
       "id": "open"
     },
     {
-      "at": "2026-12-09T19:30:00.000Z",
-      "taipei": "2026/12/10（週四） 03:30",
+      "at": "2026-12-10T19:30:00.000Z",
+      "taipei": "2026/12/11（週五） 03:30",
       "label": "收盤前",
       "id": "preclose"
     },
     {
-      "at": "2026-12-09T21:15:00.000Z",
-      "taipei": "2026/12/10（週四） 05:15",
+      "at": "2026-12-10T21:15:00.000Z",
+      "taipei": "2026/12/11（週五） 05:15",
       "label": "收盤後",
       "id": "after"
     }
@@ -71,9 +82,9 @@
         "新聞淨利多 +3",
         "成交量明顯放大"
       ],
-      "lastPrice": 40.42,
-      "lastPriceTime": "2026-12-09T05:51:25.927Z",
-      "daysHeld": 7
+      "lastPrice": 40.41,
+      "lastPriceTime": "2026-12-10T05:53:11.744Z",
+      "daysHeld": 8
     },
     {
       "id": "P-BOX-1796226176252-1",
@@ -97,36 +108,9 @@
         "強勢上漲 ≥5%",
         "新聞淨利多 +4"
       ],
-      "lastPrice": 49.85,
-      "lastPriceTime": "2026-12-09T05:51:25.927Z",
-      "daysHeld": 5
-    },
-    {
-      "id": "P-BLSH-1796704427975-2",
-      "symbol": "BLSH",
-      "name": "Bullish",
-      "side": "long",
-      "shares": 2,
-      "entry": 19.98,
-      "stop": 19.28,
-      "target": 21.24,
-      "entryTime": "2026-12-08T04:33:47.975Z",
-      "entrySession": "2026-12-08",
-      "notional": 39.96,
-      "score": 76,
-      "decisionText": "批准執行",
-      "reasons": [
-        "單日波動 ≥5%",
-        "今日上漲",
-        "成交量尚可",
-        "利多關鍵字 ×3",
-        "利空關鍵字 ×1",
-        "強勢上漲 ≥5%",
-        "新聞淨利多 +2"
-      ],
-      "lastPrice": 20.81,
-      "lastPriceTime": "2026-12-09T05:51:25.927Z",
-      "daysHeld": 1
+      "lastPrice": 48.45,
+      "lastPriceTime": "2026-12-10T05:53:11.744Z",
+      "daysHeld": 6
     },
     {
       "id": "P-CMCSA-1796779485894-1",
@@ -151,36 +135,9 @@
         "新聞淨利多 +3",
         "成交量明顯放大"
       ],
-      "lastPrice": 27.31,
-      "lastPriceTime": "2026-12-09T05:51:25.927Z",
-      "daysHeld": 0
-    },
-    {
-      "id": "P-FSLY-1796789565341-1",
-      "symbol": "FSLY",
-      "name": "Fastly, Inc.",
-      "side": "long",
-      "shares": 1,
-      "entry": 20.67,
-      "stop": 19.95,
-      "target": 21.97,
-      "entryTime": "2026-12-09T04:12:45.341Z",
-      "entrySession": "2026-12-09",
-      "notional": 20.67,
-      "score": 90,
-      "decisionText": "批准執行",
-      "reasons": [
-        "單日波動 ≥5%",
-        "今日上漲",
-        "成交量較大",
-        "利多關鍵字 ×4",
-        "強勢上漲 ≥5%",
-        "新聞淨利多 +4",
-        "成交量偏高"
-      ],
-      "lastPrice": 20.67,
-      "lastPriceTime": "2026-12-09T05:51:25.927Z",
-      "daysHeld": 0
+      "lastPrice": 27.17,
+      "lastPriceTime": "2026-12-10T05:53:11.744Z",
+      "daysHeld": 1
     }
   ],
   "closedTrades": [
@@ -729,6 +686,64 @@
         "新聞淨利多 +2",
         "成交量明顯放大"
       ]
+    },
+    {
+      "id": "P-BLSH-1796704427975-2",
+      "symbol": "BLSH",
+      "side": "long",
+      "shares": 2,
+      "entry": 19.98,
+      "exit": 21.49,
+      "stop": 19.28,
+      "target": 21.24,
+      "entryTime": "2026-12-08T04:33:47.975Z",
+      "exitTime": "2026-12-09T14:30:00.000Z",
+      "entrySession": "2026-12-08",
+      "exitSession": "2026-12-09",
+      "exitReason": "target",
+      "exitReasonText": "觸及目標",
+      "pnl": 3.02,
+      "pnlPct": 7.56,
+      "score": 76,
+      "holdTradingDays": 2,
+      "reasons": [
+        "單日波動 ≥5%",
+        "今日上漲",
+        "成交量尚可",
+        "利多關鍵字 ×3",
+        "利空關鍵字 ×1",
+        "強勢上漲 ≥5%",
+        "新聞淨利多 +2"
+      ]
+    },
+    {
+      "id": "P-FSLY-1796789565341-1",
+      "symbol": "FSLY",
+      "side": "long",
+      "shares": 1,
+      "entry": 20.67,
+      "exit": 19.95,
+      "stop": 19.95,
+      "target": 21.97,
+      "entryTime": "2026-12-09T04:12:45.341Z",
+      "exitTime": "2026-12-09T15:30:00.000Z",
+      "entrySession": "2026-12-09",
+      "exitSession": "2026-12-09",
+      "exitReason": "stop",
+      "exitReasonText": "觸及停損",
+      "pnl": -0.72,
+      "pnlPct": -3.48,
+      "score": 90,
+      "holdTradingDays": 1,
+      "reasons": [
+        "單日波動 ≥5%",
+        "今日上漲",
+        "成交量較大",
+        "利多關鍵字 ×4",
+        "強勢上漲 ≥5%",
+        "新聞淨利多 +4",
+        "成交量偏高"
+      ]
     }
   ],
   "equityCurve": [
@@ -976,6 +991,13 @@
       "session": "2026-12-08",
       "equity": 10580.59,
       "cash": 2.96
+    },
+    {
+      "t": "2026-12-10T05:53:11.744Z",
+      "taipei": "2026/12/10（週四） 13:53",
+      "session": "2026-12-09",
+      "equity": 10441.09,
+      "cash": 65.89
     }
   ],
   "lastRanking": [
@@ -2613,14 +2635,14 @@
   ],
   "lastRankingAt": "2026-12-09T04:12:45.341Z",
   "stats": {
-    "closedCount": 19,
-    "wins": 8,
-    "losses": 11,
+    "closedCount": 21,
+    "wins": 9,
+    "losses": 12,
     "breakeven": 0,
-    "winRate": 0.42105263157894735,
-    "realizedPnl": 532.14,
-    "equity": 10580.59,
-    "cash": 2.96,
-    "totalReturn": 0.05805900000000001
+    "winRate": 0.42857142857142855,
+    "realizedPnl": 534.44,
+    "equity": 10441.09,
+    "cash": 65.89,
+    "totalReturn": 0.044109000000000016
   }
 }
