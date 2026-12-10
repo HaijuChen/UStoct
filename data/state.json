@@ -13,28 +13,17 @@
   "equity": 10441.09,
   "marketSession": "2026-12-09",
   "lastRun": {
-    "at": "2026-12-10T05:53:11.744Z",
-    "taipei": "2026/12/10（週四） 13:53",
+    "at": "2026-12-10T08:28:26.867Z",
+    "taipei": "2026/12/10（週四） 16:28",
     "status": "skipped",
     "mode": "auto",
     "reason": "今日（2026-12-10）行情尚未更新，最後交易日 2026-12-09，不開新倉。",
     "marketSession": "2026-12-09",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 1320,
+    "durationMs": 1202,
     "opened": [],
-    "closed": [
-      {
-        "symbol": "BLSH",
-        "reason": "target",
-        "pnl": 3.02
-      },
-      {
-        "symbol": "FSLY",
-        "reason": "stop",
-        "pnl": -0.72
-      }
-    ],
+    "closed": [],
     "scanned": 0,
     "failed": []
   },
@@ -83,7 +72,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 40.41,
-      "lastPriceTime": "2026-12-10T05:53:11.744Z",
+      "lastPriceTime": "2026-12-10T08:28:26.867Z",
       "daysHeld": 8
     },
     {
@@ -109,7 +98,7 @@
         "新聞淨利多 +4"
       ],
       "lastPrice": 48.45,
-      "lastPriceTime": "2026-12-10T05:53:11.744Z",
+      "lastPriceTime": "2026-12-10T08:28:26.867Z",
       "daysHeld": 6
     },
     {
@@ -136,7 +125,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 27.17,
-      "lastPriceTime": "2026-12-10T05:53:11.744Z",
+      "lastPriceTime": "2026-12-10T08:28:26.867Z",
       "daysHeld": 1
     }
   ],
@@ -995,6 +984,13 @@
     {
       "t": "2026-12-10T05:53:11.744Z",
       "taipei": "2026/12/10（週四） 13:53",
+      "session": "2026-12-09",
+      "equity": 10441.09,
+      "cash": 65.89
+    },
+    {
+      "t": "2026-12-10T08:28:26.867Z",
+      "taipei": "2026/12/10（週四） 16:28",
       "session": "2026-12-09",
       "equity": 10441.09,
       "cash": 65.89
