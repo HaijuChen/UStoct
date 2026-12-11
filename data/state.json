@@ -13,28 +13,17 @@
   "equity": 10241.52,
   "marketSession": "2026-12-10",
   "lastRun": {
-    "at": "2026-12-11T07:45:44.938Z",
-    "taipei": "2026/12/11（週五） 15:45",
+    "at": "2026-12-11T09:48:00.535Z",
+    "taipei": "2026/12/11（週五） 17:48",
     "status": "skipped",
     "mode": "auto",
     "reason": "今日（2026-12-11）行情尚未更新，最後交易日 2026-12-10，不開新倉。",
     "marketSession": "2026-12-10",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 1347,
+    "durationMs": 426,
     "opened": [],
-    "closed": [
-      {
-        "symbol": "BOX",
-        "reason": "stop",
-        "pnl": -146.2
-      },
-      {
-        "symbol": "CMCSA",
-        "reason": "stop",
-        "pnl": -141.12
-      }
-    ],
+    "closed": [],
     "scanned": 0,
     "failed": []
   },
@@ -83,7 +72,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 40.38,
-      "lastPriceTime": "2026-12-11T07:45:44.938Z",
+      "lastPriceTime": "2026-12-11T09:48:00.535Z",
       "daysHeld": 9
     }
   ],
@@ -1020,6 +1009,13 @@
     {
       "t": "2026-12-11T07:45:44.938Z",
       "taipei": "2026/12/11（週五） 15:45",
+      "session": "2026-12-10",
+      "equity": 10241.52,
+      "cash": 7980.24
+    },
+    {
+      "t": "2026-12-11T09:48:00.535Z",
+      "taipei": "2026/12/11（週五） 17:48",
       "session": "2026-12-10",
       "equity": 10241.52,
       "cash": 7980.24
