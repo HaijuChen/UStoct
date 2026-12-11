@@ -9,40 +9,51 @@
     "currency": "USD"
   },
   "initialCapital": 10000,
-  "cash": 65.89,
-  "equity": 10441.09,
-  "marketSession": "2026-12-09",
+  "cash": 7980.24,
+  "equity": 10241.52,
+  "marketSession": "2026-12-10",
   "lastRun": {
-    "at": "2026-12-10T09:43:34.423Z",
-    "taipei": "2026/12/10（週四） 17:43",
+    "at": "2026-12-11T07:45:44.938Z",
+    "taipei": "2026/12/11（週五） 15:45",
     "status": "skipped",
     "mode": "auto",
-    "reason": "今日（2026-12-10）行情尚未更新，最後交易日 2026-12-09，不開新倉。",
-    "marketSession": "2026-12-09",
+    "reason": "今日（2026-12-11）行情尚未更新，最後交易日 2026-12-10，不開新倉。",
+    "marketSession": "2026-12-10",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 965,
+    "durationMs": 1347,
     "opened": [],
-    "closed": [],
+    "closed": [
+      {
+        "symbol": "BOX",
+        "reason": "stop",
+        "pnl": -146.2
+      },
+      {
+        "symbol": "CMCSA",
+        "reason": "stop",
+        "pnl": -141.12
+      }
+    ],
     "scanned": 0,
     "failed": []
   },
   "nextRuns": [
     {
-      "at": "2026-12-10T15:30:00.000Z",
-      "taipei": "2026/12/10（週四） 23:30",
+      "at": "2026-12-11T15:30:00.000Z",
+      "taipei": "2026/12/11（週五） 23:30",
       "label": "開盤後",
       "id": "open"
     },
     {
-      "at": "2026-12-10T19:30:00.000Z",
-      "taipei": "2026/12/11（週五） 03:30",
+      "at": "2026-12-11T19:30:00.000Z",
+      "taipei": "2026/12/12（週六） 03:30",
       "label": "收盤前",
       "id": "preclose"
     },
     {
-      "at": "2026-12-10T21:15:00.000Z",
-      "taipei": "2026/12/11（週五） 05:15",
+      "at": "2026-12-11T21:15:00.000Z",
+      "taipei": "2026/12/12（週六） 05:15",
       "label": "收盤後",
       "id": "after"
     }
@@ -71,62 +82,9 @@
         "新聞淨利多 +3",
         "成交量明顯放大"
       ],
-      "lastPrice": 40.41,
-      "lastPriceTime": "2026-12-10T09:43:34.423Z",
-      "daysHeld": 8
-    },
-    {
-      "id": "P-BOX-1796226176252-1",
-      "symbol": "BOX",
-      "name": "Box, Inc.",
-      "side": "long",
-      "shares": 85,
-      "entry": 49.26,
-      "stop": 47.54,
-      "target": 52.36,
-      "entryTime": "2026-12-02T15:42:56.252Z",
-      "entrySession": "2026-12-02",
-      "notional": 4187.1,
-      "score": 87,
-      "decisionText": "批准執行",
-      "reasons": [
-        "單日波動 ≥5%",
-        "今日上漲",
-        "成交量尚可",
-        "利多關鍵字 ×4",
-        "強勢上漲 ≥5%",
-        "新聞淨利多 +4"
-      ],
-      "lastPrice": 48.45,
-      "lastPriceTime": "2026-12-10T09:43:34.423Z",
-      "daysHeld": 6
-    },
-    {
-      "id": "P-CMCSA-1796779485894-1",
-      "symbol": "CMCSA",
-      "name": "Comcast Corporation",
-      "side": "long",
-      "shares": 147,
-      "entry": 27.31,
-      "stop": 26.35,
-      "target": 29.04,
-      "entryTime": "2026-12-09T01:24:45.894Z",
-      "entrySession": "2026-12-09",
-      "notional": 4014.57,
-      "score": 86,
-      "decisionText": "批准執行",
-      "reasons": [
-        "單日波動 ≥5%",
-        "今日上漲",
-        "成交量較大",
-        "利多關鍵字 ×3",
-        "強勢上漲 ≥5%",
-        "新聞淨利多 +3",
-        "成交量明顯放大"
-      ],
-      "lastPrice": 27.17,
-      "lastPriceTime": "2026-12-10T09:43:34.423Z",
-      "daysHeld": 1
+      "lastPrice": 40.38,
+      "lastPriceTime": "2026-12-11T07:45:44.938Z",
+      "daysHeld": 9
     }
   ],
   "closedTrades": [
@@ -733,6 +691,63 @@
         "新聞淨利多 +4",
         "成交量偏高"
       ]
+    },
+    {
+      "id": "P-BOX-1796226176252-1",
+      "symbol": "BOX",
+      "side": "long",
+      "shares": 85,
+      "entry": 49.26,
+      "exit": 47.54,
+      "stop": 47.54,
+      "target": 52.36,
+      "entryTime": "2026-12-02T15:42:56.252Z",
+      "exitTime": "2026-12-10T17:25:00.000Z",
+      "entrySession": "2026-12-02",
+      "exitSession": "2026-12-10",
+      "exitReason": "stop",
+      "exitReasonText": "觸及停損",
+      "pnl": -146.2,
+      "pnlPct": -3.49,
+      "score": 87,
+      "holdTradingDays": 7,
+      "reasons": [
+        "單日波動 ≥5%",
+        "今日上漲",
+        "成交量尚可",
+        "利多關鍵字 ×4",
+        "強勢上漲 ≥5%",
+        "新聞淨利多 +4"
+      ]
+    },
+    {
+      "id": "P-CMCSA-1796779485894-1",
+      "symbol": "CMCSA",
+      "side": "long",
+      "shares": 147,
+      "entry": 27.31,
+      "exit": 26.35,
+      "stop": 26.35,
+      "target": 29.04,
+      "entryTime": "2026-12-09T01:24:45.894Z",
+      "exitTime": "2026-12-10T19:35:00.000Z",
+      "entrySession": "2026-12-09",
+      "exitSession": "2026-12-10",
+      "exitReason": "stop",
+      "exitReasonText": "觸及停損",
+      "pnl": -141.12,
+      "pnlPct": -3.52,
+      "score": 86,
+      "holdTradingDays": 2,
+      "reasons": [
+        "單日波動 ≥5%",
+        "今日上漲",
+        "成交量較大",
+        "利多關鍵字 ×3",
+        "強勢上漲 ≥5%",
+        "新聞淨利多 +3",
+        "成交量明顯放大"
+      ]
     }
   ],
   "equityCurve": [
@@ -1001,6 +1016,13 @@
       "session": "2026-12-09",
       "equity": 10441.09,
       "cash": 65.89
+    },
+    {
+      "t": "2026-12-11T07:45:44.938Z",
+      "taipei": "2026/12/11（週五） 15:45",
+      "session": "2026-12-10",
+      "equity": 10241.52,
+      "cash": 7980.24
     }
   ],
   "lastRanking": [
@@ -2638,14 +2660,14 @@
   ],
   "lastRankingAt": "2026-12-09T04:12:45.341Z",
   "stats": {
-    "closedCount": 21,
+    "closedCount": 23,
     "wins": 9,
-    "losses": 12,
+    "losses": 14,
     "breakeven": 0,
-    "winRate": 0.42857142857142855,
-    "realizedPnl": 534.44,
-    "equity": 10441.09,
-    "cash": 65.89,
-    "totalReturn": 0.044109000000000016
+    "winRate": 0.391304347826087,
+    "realizedPnl": 247.12,
+    "equity": 10241.52,
+    "cash": 7980.24,
+    "totalReturn": 0.024152000000000045
   }
 }
