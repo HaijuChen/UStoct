@@ -13,23 +13,17 @@
   "equity": 10240.96,
   "marketSession": "2026-12-11",
   "lastRun": {
-    "at": "2026-12-12T07:48:34.392Z",
-    "taipei": "2026/12/12（週六） 15:48",
+    "at": "2026-12-12T10:13:48.022Z",
+    "taipei": "2026/12/12（週六） 18:13",
     "status": "skipped",
     "mode": "auto",
     "reason": "美股週末休市，不開新倉。仍會檢查既有持倉的停損、目標與到期。",
     "marketSession": "2026-12-11",
     "clock": "weekend",
-    "probed": "SPY",
-    "durationMs": 636,
+    "probed": null,
+    "durationMs": 391,
     "opened": [],
-    "closed": [
-      {
-        "symbol": "LIND",
-        "reason": "time",
-        "pnl": -6.16
-      }
-    ],
+    "closed": [],
     "scanned": 0,
     "failed": []
   },
@@ -1037,6 +1031,13 @@
     {
       "t": "2026-12-12T07:48:34.392Z",
       "taipei": "2026/12/12（週六） 15:48",
+      "session": "2026-12-11",
+      "equity": 10240.96,
+      "cash": 10240.96
+    },
+    {
+      "t": "2026-12-12T10:13:48.022Z",
+      "taipei": "2026/12/12（週六） 18:13",
       "session": "2026-12-11",
       "equity": 10240.96,
       "cash": 10240.96
