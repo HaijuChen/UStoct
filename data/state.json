@@ -9,79 +9,56 @@
     "currency": "USD"
   },
   "initialCapital": 10000,
-  "cash": 0.84,
-  "equity": 10210.25,
+  "cash": 8484.49,
+  "equity": 10220.35,
   "marketSession": "2026-12-15",
   "lastRun": {
-    "at": "2026-12-15T15:27:18.442Z",
-    "taipei": "2026/12/15（週二） 23:27",
-    "status": "ok",
+    "at": "2026-12-16T07:26:28.345Z",
+    "taipei": "2026/12/16（週三） 15:26",
+    "status": "skipped",
     "mode": "auto",
-    "reason": "已更新 2026-12-15 的模擬帳本。",
+    "reason": "今日（2026-12-16）行情尚未更新，最後交易日 2026-12-14，不開新倉。",
     "marketSession": "2026-12-15",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 4922,
-    "opened": [
-      "KOD"
-    ],
+    "durationMs": 1382,
+    "opened": [],
     "closed": [
       {
-        "symbol": "ALAB",
+        "symbol": "NET",
+        "reason": "target",
+        "pnl": 266.76
+      },
+      {
+        "symbol": "KOD",
         "reason": "stop",
-        "pnl": -149.6
+        "pnl": -144.32
       }
     ],
-    "scanned": 40,
+    "scanned": 0,
     "failed": []
   },
   "nextRuns": [
     {
-      "at": "2026-12-15T15:30:00.000Z",
-      "taipei": "2026/12/15（週二） 23:30",
+      "at": "2026-12-16T15:30:00.000Z",
+      "taipei": "2026/12/16（週三） 23:30",
       "label": "開盤後",
       "id": "open"
     },
     {
-      "at": "2026-12-15T19:30:00.000Z",
-      "taipei": "2026/12/16（週三） 03:30",
+      "at": "2026-12-16T19:30:00.000Z",
+      "taipei": "2026/12/17（週四） 03:30",
       "label": "收盤前",
       "id": "preclose"
     },
     {
-      "at": "2026-12-15T21:15:00.000Z",
-      "taipei": "2026/12/16（週三） 05:15",
+      "at": "2026-12-16T21:15:00.000Z",
+      "taipei": "2026/12/17（週四） 05:15",
       "label": "收盤後",
       "id": "after"
     }
   ],
   "openPositions": [
-    {
-      "id": "P-NET-1797345912036-2",
-      "symbol": "NET",
-      "name": "Cloudflare, Inc.",
-      "side": "long",
-      "shares": 13,
-      "entry": 325.73,
-      "stop": 314.32,
-      "target": 346.25,
-      "entryTime": "2026-12-15T14:45:12.036Z",
-      "entrySession": "2026-12-15",
-      "notional": 4234.49,
-      "score": 83,
-      "decisionText": "批准執行",
-      "reasons": [
-        "單日波動 ≥3%",
-        "今日上漲",
-        "成交量尚可",
-        "利多關鍵字 ×4",
-        "明顯上漲 ≥3%",
-        "新聞淨利多 +4"
-      ],
-      "lastPrice": 333.8,
-      "lastPriceTime": "2026-12-15T15:27:18.442Z",
-      "daysHeld": 1
-    },
     {
       "id": "P-ANT-1797345912036-3",
       "symbol": "ANT",
@@ -106,8 +83,8 @@
         "新聞淨利多 +1",
         "成交量明顯放大"
       ],
-      "lastPrice": 129.82,
-      "lastPriceTime": "2026-12-15T15:27:18.442Z",
+      "lastPrice": 129.22,
+      "lastPriceTime": "2026-12-16T07:26:28.345Z",
       "daysHeld": 1
     },
     {
@@ -133,8 +110,8 @@
         "新聞淨利多 +1",
         "成交量明顯放大"
       ],
-      "lastPrice": 40.85,
-      "lastPriceTime": "2026-12-15T15:27:18.442Z",
+      "lastPrice": 41.24,
+      "lastPriceTime": "2026-12-16T07:26:28.345Z",
       "daysHeld": 1
     },
     {
@@ -158,34 +135,8 @@
         "強勢上漲 ≥5%",
         "新聞淨利多 +1"
       ],
-      "lastPrice": 14.775,
-      "lastPriceTime": "2026-12-15T15:27:18.442Z",
-      "daysHeld": 1
-    },
-    {
-      "id": "P-KOD-1797348438442-2",
-      "symbol": "KOD",
-      "name": "Kodiak Sciences Inc",
-      "side": "long",
-      "shares": 32,
-      "entry": 128.96,
-      "stop": 124.45,
-      "target": 137.08,
-      "entryTime": "2026-12-15T15:27:18.442Z",
-      "entrySession": "2026-12-15",
-      "notional": 4126.72,
-      "score": 70,
-      "decisionText": "批准執行",
-      "reasons": [
-        "單日波動 ≥5%",
-        "今日上漲",
-        "成交量尚可",
-        "利多關鍵字 ×1",
-        "強勢上漲 ≥5%",
-        "新聞淨利多 +1"
-      ],
-      "lastPrice": 128.96,
-      "lastPriceTime": "2026-12-15T15:27:18.442Z",
+      "lastPrice": 14.76,
+      "lastPriceTime": "2026-12-16T07:26:28.345Z",
       "daysHeld": 1
     }
   ],
@@ -906,6 +857,62 @@
         "強勢上漲 ≥5%",
         "新聞淨利多 +4"
       ]
+    },
+    {
+      "id": "P-NET-1797345912036-2",
+      "symbol": "NET",
+      "side": "long",
+      "shares": 13,
+      "entry": 325.73,
+      "exit": 346.25,
+      "stop": 314.32,
+      "target": 346.25,
+      "entryTime": "2026-12-15T14:45:12.036Z",
+      "exitTime": "2026-12-15T17:45:00.000Z",
+      "entrySession": "2026-12-15",
+      "exitSession": "2026-12-15",
+      "exitReason": "target",
+      "exitReasonText": "觸及目標",
+      "pnl": 266.76,
+      "pnlPct": 6.3,
+      "score": 83,
+      "holdTradingDays": 1,
+      "reasons": [
+        "單日波動 ≥3%",
+        "今日上漲",
+        "成交量尚可",
+        "利多關鍵字 ×4",
+        "明顯上漲 ≥3%",
+        "新聞淨利多 +4"
+      ]
+    },
+    {
+      "id": "P-KOD-1797348438442-2",
+      "symbol": "KOD",
+      "side": "long",
+      "shares": 32,
+      "entry": 128.96,
+      "exit": 124.45,
+      "stop": 124.45,
+      "target": 137.08,
+      "entryTime": "2026-12-15T15:27:18.442Z",
+      "exitTime": "2026-12-15T15:45:00.000Z",
+      "entrySession": "2026-12-15",
+      "exitSession": "2026-12-15",
+      "exitReason": "stop",
+      "exitReasonText": "觸及停損",
+      "pnl": -144.32,
+      "pnlPct": -3.5,
+      "score": 70,
+      "holdTradingDays": 1,
+      "reasons": [
+        "單日波動 ≥5%",
+        "今日上漲",
+        "成交量尚可",
+        "利多關鍵字 ×1",
+        "強勢上漲 ≥5%",
+        "新聞淨利多 +1"
+      ]
     }
   ],
   "equityCurve": [
@@ -1237,6 +1244,13 @@
       "session": "2026-12-15",
       "equity": 10210.25,
       "cash": 0.84
+    },
+    {
+      "t": "2026-12-16T07:26:28.345Z",
+      "taipei": "2026/12/16（週三） 15:26",
+      "session": "2026-12-15",
+      "equity": 10220.35,
+      "cash": 8484.49
     }
   ],
   "lastRanking": [
@@ -2850,14 +2864,14 @@
   ],
   "lastRankingAt": "2026-12-15T15:27:18.442Z",
   "stats": {
-    "closedCount": 25,
-    "wins": 9,
-    "losses": 16,
+    "closedCount": 27,
+    "wins": 10,
+    "losses": 17,
     "breakeven": 0,
-    "winRate": 0.36,
-    "realizedPnl": 91.36,
-    "equity": 10210.25,
-    "cash": 0.84,
-    "totalReturn": 0.021025
+    "winRate": 0.37037037037037035,
+    "realizedPnl": 213.8,
+    "equity": 10220.35,
+    "cash": 8484.49,
+    "totalReturn": 0.022035000000000037
   }
 }
