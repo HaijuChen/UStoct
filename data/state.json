@@ -13,27 +13,17 @@
   "equity": 10250.99,
   "marketSession": "2026-12-16",
   "lastRun": {
-    "at": "2026-12-16T22:43:46.380Z",
-    "taipei": "2026/12/17（週四） 06:43",
+    "at": "2026-12-17T00:59:08.367Z",
+    "taipei": "2026/12/17（週四） 08:59",
     "status": "ok",
     "mode": "auto",
     "reason": "已更新 2026-12-16 的模擬帳本。",
     "marketSession": "2026-12-16",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 4141,
-    "opened": [
-      "CIEN",
-      "CBRS",
-      "TXG"
-    ],
-    "closed": [
-      {
-        "symbol": "CRWV",
-        "reason": "target",
-        "pnl": 2.61
-      }
-    ],
+    "durationMs": 5022,
+    "opened": [],
+    "closed": [],
     "scanned": 40,
     "failed": []
   },
@@ -83,7 +73,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 131.4,
-      "lastPriceTime": "2026-12-16T22:43:46.380Z",
+      "lastPriceTime": "2026-12-17T00:59:08.367Z",
       "daysHeld": 2
     },
     {
@@ -108,7 +98,7 @@
         "新聞淨利多 +1"
       ],
       "lastPrice": 14.38,
-      "lastPriceTime": "2026-12-16T22:43:46.380Z",
+      "lastPriceTime": "2026-12-17T00:59:08.367Z",
       "daysHeld": 2
     },
     {
@@ -135,7 +125,7 @@
         "成交量偏高"
       ],
       "lastPrice": 279.42,
-      "lastPriceTime": "2026-12-16T22:43:46.380Z",
+      "lastPriceTime": "2026-12-17T00:59:08.367Z",
       "daysHeld": 0
     },
     {
@@ -162,7 +152,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 127.61,
-      "lastPriceTime": "2026-12-16T22:43:46.380Z",
+      "lastPriceTime": "2026-12-17T00:59:08.367Z",
       "daysHeld": 0
     },
     {
@@ -189,7 +179,7 @@
         "成交量偏高"
       ],
       "lastPrice": 71.67,
-      "lastPriceTime": "2026-12-16T22:43:46.380Z",
+      "lastPriceTime": "2026-12-17T00:59:08.367Z",
       "daysHeld": 0
     }
   ],
@@ -1354,6 +1344,13 @@
       "session": "2026-12-16",
       "equity": 10250.99,
       "cash": 54.31
+    },
+    {
+      "t": "2026-12-17T00:59:08.367Z",
+      "taipei": "2026/12/17（週四） 08:59",
+      "session": "2026-12-16",
+      "equity": 10250.99,
+      "cash": 54.31
     }
   ],
   "lastRanking": [
@@ -1395,9 +1392,8 @@
         "Ciena Soars 12% as Susquehanna Starts Coverage, Calls It One of AI’s “Major Beneficiaries”",
         "CoreWeave Soars 12% as Jabil’s AI Beat Sparks Rebound in Battered AI Stocks"
       ],
-      "outcome": "opened",
-      "outcomeText": "已開倉",
-      "shares": 15
+      "outcome": "skipped",
+      "outcomeText": "已有持倉"
     },
     {
       "rank": 2,
@@ -1437,9 +1433,8 @@
         "Cerebras Systems Insider Sold Shares Worth $13,194,597, According to a Recent SEC Filing",
         "3 AI Chip Stocks Investors Are Considering Beyond Nvidia Stock"
       ],
-      "outcome": "opened",
-      "outcomeText": "已開倉",
-      "shares": 33
+      "outcome": "skipped",
+      "outcomeText": "已有持倉"
     },
     {
       "rank": 3,
@@ -1477,11 +1472,10 @@
       ],
       "headlines": [
         "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-        "Sector Update: Healthcare Stocks Advance Late Afternoon"
+        "10x Genomics Stock In Focus After UC San Diego Cancer Research Deal"
       ],
-      "outcome": "opened",
-      "outcomeText": "已開倉",
-      "shares": 1
+      "outcome": "skipped",
+      "outcomeText": "已有持倉"
     },
     {
       "rank": 4,
@@ -1607,6 +1601,47 @@
     },
     {
       "rank": 7,
+      "symbol": "ANT",
+      "name": "Anthropic, PBC",
+      "sources": [
+        "active"
+      ],
+      "session": "2026-12-16",
+      "price": 131.4,
+      "changePct": 1.69,
+      "volume": 142323792,
+      "scores": {
+        "scout": 73,
+        "news": 74,
+        "sentiment": 72,
+        "composite": 73
+      },
+      "decision": "buy",
+      "action": "approve",
+      "decisionText": "批准執行",
+      "riskPass": true,
+      "suggestedShares": 32,
+      "entry": 131.4,
+      "stop": 126.8,
+      "target": 139.68,
+      "reasons": [
+        "有一定波動",
+        "今日上漲",
+        "成交量較大",
+        "利多關鍵字 ×2",
+        "溫和上漲",
+        "新聞淨利多 +2",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+        "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "已有持倉"
+    },
+    {
+      "rank": 8,
       "symbol": "ORKA",
       "name": "Oruka Therapeutics, Inc.",
       "sources": [
@@ -1647,7 +1682,7 @@
       "outcomeText": "持倉已滿"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "symbol": "CLS",
       "name": "Celestica, Inc.",
       "sources": [
@@ -1689,7 +1724,7 @@
       "outcomeText": "持倉已滿"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "symbol": "JBL",
       "name": "Jabil Inc.",
       "sources": [
@@ -1730,7 +1765,7 @@
       "outcomeText": "持倉已滿"
     },
     {
-      "rank": 10,
+      "rank": 11,
       "symbol": "META",
       "name": "Meta Platforms, Inc.",
       "sources": [
@@ -1764,14 +1799,14 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "Half of Broadcom's revenue came from five customers last year",
-        "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia"
+        "Meta's data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
+        "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus"
       ],
       "outcome": "skipped",
       "outcomeText": "持倉已滿"
     },
     {
-      "rank": 11,
+      "rank": 12,
       "symbol": "TWST",
       "name": "Twist Bioscience Corporation",
       "sources": [
@@ -1812,7 +1847,48 @@
       "outcomeText": "持倉已滿"
     },
     {
-      "rank": 12,
+      "rank": 13,
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-16",
+      "price": 250.29,
+      "changePct": -0.23,
+      "volume": 49478511,
+      "scores": {
+        "scout": 45,
+        "news": 86,
+        "sentiment": 71,
+        "composite": 67
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 17,
+      "entry": 250.29,
+      "stop": 241.53,
+      "target": 266.06,
+      "reasons": [
+        "波動較小",
+        "今日下跌",
+        "成交量較大",
+        "利多關鍵字 ×3",
+        "幾乎平盤",
+        "新聞淨利多 +3",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+        "Lumentum Soars 8% With Marvell as China Says Trump Is “Willing to Export More Chips”"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 14,
       "symbol": "ALKS",
       "name": "Alkermes plc",
       "sources": [
@@ -1853,7 +1929,7 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 13,
+      "rank": 15,
       "symbol": "CRWV",
       "name": "CoreWeave, Inc.",
       "sources": [
@@ -1895,7 +1971,48 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 14,
+      "rank": 16,
+      "symbol": "SNDK",
+      "name": "Sandisk Corporation",
+      "sources": [
+        "active"
+      ],
+      "session": "2026-12-16",
+      "price": 92.01,
+      "changePct": 11.87,
+      "volume": 104734084,
+      "scores": {
+        "scout": 88,
+        "news": 50,
+        "sentiment": 59,
+        "composite": 66
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 46,
+      "entry": 92.01,
+      "stop": 88.79,
+      "target": 97.81,
+      "reasons": [
+        "單日波動 ≥5%",
+        "今日上漲",
+        "成交量較大",
+        "強勢上漲 ≥5%",
+        "新聞極性中性",
+        "成交量明顯放大",
+        "⚠ 大漲但新聞支撐不足"
+      ],
+      "headlines": [
+        "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+        "Sandisk’s Margins Went From 30% to 85% Gross. Micron’s Are Already Past That. Can They Stay There?"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 17,
       "symbol": "AVGO",
       "name": "Broadcom Inc.",
       "sources": [
@@ -1928,14 +2045,14 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "Half of Broadcom's revenue came from five customers last year",
-        "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports"
+        "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
+        "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 15,
+      "rank": 18,
       "symbol": "INTC",
       "name": "Intel Corporation",
       "sources": [
@@ -1975,7 +2092,7 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 16,
+      "rank": 19,
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
       "sources": [
@@ -2004,19 +2121,21 @@
         "單日波動 ≥3%",
         "今日上漲",
         "成交量較大",
+        "利多關鍵字 ×1",
+        "利空關鍵字 ×1",
         "明顯上漲 ≥3%",
         "新聞極性中性",
         "成交量明顯放大"
       ],
       "headlines": [
-        "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
-        "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move"
+        "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+        "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 17,
+      "rank": 20,
       "symbol": "MA",
       "name": "Mastercard Incorporated",
       "sources": [
@@ -2057,129 +2176,6 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 18,
-      "symbol": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-16",
-      "price": 250.29,
-      "changePct": -0.23,
-      "volume": 49478511,
-      "scores": {
-        "scout": 45,
-        "news": 74,
-        "sentiment": 65,
-        "composite": 61
-      },
-      "decision": "reduce",
-      "action": "reduce",
-      "decisionText": "縮小部位執行",
-      "riskPass": true,
-      "suggestedShares": 17,
-      "entry": 250.29,
-      "stop": 241.53,
-      "target": 266.06,
-      "reasons": [
-        "波動較小",
-        "今日下跌",
-        "成交量較大",
-        "利多關鍵字 ×2",
-        "幾乎平盤",
-        "新聞淨利多 +2",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "Amazon showdown in NYC: online retailer sticks to exit threat",
-        "Palo Alto Networks vs. Zscaler: One Cybersecurity Stock Is the Better Buy for 2027"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "只建議縮小，自動不進場"
-    },
-    {
-      "rank": 19,
-      "symbol": "ANT",
-      "name": "Anthropic, PBC",
-      "sources": [
-        "active"
-      ],
-      "session": "2026-12-16",
-      "price": 131.4,
-      "changePct": 1.69,
-      "volume": 142323792,
-      "scores": {
-        "scout": 73,
-        "news": 50,
-        "sentiment": 60,
-        "composite": 61
-      },
-      "decision": "reduce",
-      "action": "reduce",
-      "decisionText": "縮小部位執行",
-      "riskPass": true,
-      "suggestedShares": 32,
-      "entry": 131.4,
-      "stop": 126.8,
-      "target": 139.68,
-      "reasons": [
-        "有一定波動",
-        "今日上漲",
-        "成交量較大",
-        "溫和上漲",
-        "新聞極性中性",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "Half of Broadcom's revenue came from five customers last year",
-        "TeraWulf's Raylan Finance Unit Prices $5.25 Billion Senior Secured Notes Offering"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "只建議縮小，自動不進場"
-    },
-    {
-      "rank": 20,
-      "symbol": "NFLX",
-      "name": "Netflix, Inc.",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-16",
-      "price": 59.6,
-      "changePct": 1.76,
-      "volume": 51897234,
-      "scores": {
-        "scout": 73,
-        "news": 50,
-        "sentiment": 60,
-        "composite": 61
-      },
-      "decision": "reduce",
-      "action": "reduce",
-      "decisionText": "縮小部位執行",
-      "riskPass": true,
-      "suggestedShares": 71,
-      "entry": 59.6,
-      "stop": 57.51,
-      "target": 63.36,
-      "reasons": [
-        "有一定波動",
-        "今日上漲",
-        "成交量較大",
-        "利多關鍵字 ×1",
-        "利空關鍵字 ×1",
-        "溫和上漲",
-        "新聞極性中性",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander",
-        "GTN vs. NFLX: Which Stock Is the Better Value Option?"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "只建議縮小，自動不進場"
-    },
-    {
       "rank": 21,
       "symbol": "GOOGL",
       "name": "Alphabet Inc.",
@@ -2214,50 +2210,49 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "Half of Broadcom's revenue came from five customers last year",
-        "Google’s latest service shutdown says a lot about where it’s headed"
+        "This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore. I'd Be Buying All 3 of These AI Stock Right Now",
+        "Broadcom partners with SpaceX as chipmaker reveals half its revenue comes from 5 customers"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
       "rank": 22,
-      "symbol": "SNDK",
-      "name": "Sandisk Corporation",
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
       "sources": [
-        "active"
+        "watch"
       ],
       "session": "2026-12-16",
-      "price": 92.01,
-      "changePct": 11.87,
-      "volume": 104734084,
+      "price": 326.57,
+      "changePct": -0.34,
+      "volume": 54126911,
       "scores": {
-        "scout": 88,
-        "news": 38,
-        "sentiment": 54,
+        "scout": 45,
+        "news": 74,
+        "sentiment": 62,
         "composite": 60
       },
       "decision": "reduce",
       "action": "reduce",
       "decisionText": "縮小部位執行",
       "riskPass": true,
-      "suggestedShares": 46,
-      "entry": 92.01,
-      "stop": 88.79,
-      "target": 97.81,
+      "suggestedShares": 13,
+      "entry": 326.57,
+      "stop": 315.14,
+      "target": 347.14,
       "reasons": [
-        "單日波動 ≥5%",
-        "今日上漲",
+        "波動較小",
+        "今日下跌",
         "成交量較大",
-        "利空關鍵字 ×1",
-        "強勢上漲 ≥5%",
-        "新聞淨利空 -1",
-        "成交量明顯放大",
-        "⚠ 大漲但新聞支撐不足"
+        "利多關鍵字 ×2",
+        "小幅下跌",
+        "新聞淨利多 +2",
+        "成交量明顯放大"
       ],
       "headlines": [
-        "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
-        "Stocks to Watch Recap: Anthropic, Jabil, Nvidia, AMD"
+        "U.S. stock futures upbeat after tech rebound boosts Wall St",
+        "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
@@ -2419,8 +2414,8 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "Citizens JMP’s $180 Target Says CoreWeave’s 70% Selloff Went Too Far",
-        "Oracle Resold Microsoft’s Returned GPUs at a “12% Premium.” Oracle’s OpenAI Risk Just Got Smaller"
+        "How to Play IREN Stock as Nvidia Warns of Risks to Neocloud Partners",
+        "Citizens JMP’s $180 Target Says CoreWeave’s 70% Selloff Went Too Far"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
@@ -2468,6 +2463,47 @@
     },
     {
       "rank": 28,
+      "symbol": "NFLX",
+      "name": "Netflix, Inc.",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-16",
+      "price": 59.6,
+      "changePct": 1.76,
+      "volume": 51897234,
+      "scores": {
+        "scout": 73,
+        "news": 38,
+        "sentiment": 54,
+        "composite": 55
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 71,
+      "entry": 59.6,
+      "stop": 57.51,
+      "target": 63.36,
+      "reasons": [
+        "有一定波動",
+        "今日上漲",
+        "成交量較大",
+        "利空關鍵字 ×1",
+        "溫和上漲",
+        "新聞淨利空 -1",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "Netflix has a subscriber problem that Amazon Prime avoids",
+        "The “Existential” Threat to Netflix and Disney Is Clawing Viewers Back From GTA VI, per Julia Alexander"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 29,
       "symbol": "PG",
       "name": "Procter & Gamble Company (The)",
       "sources": [
@@ -2504,47 +2540,6 @@
       "headlines": [
         "Scaling Sustainability: How Certification Drives Responsible Forestry",
         "Sector Rotation Alert: 10 Reliable Dividend Stocks Hedge Funds Are Piling Into"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "只建議縮小，自動不進場"
-    },
-    {
-      "rank": 29,
-      "symbol": "AAPL",
-      "name": "Apple Inc.",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-16",
-      "price": 326.57,
-      "changePct": -0.34,
-      "volume": 54126911,
-      "scores": {
-        "scout": 45,
-        "news": 62,
-        "sentiment": 56,
-        "composite": 54
-      },
-      "decision": "reduce",
-      "action": "reduce",
-      "decisionText": "縮小部位執行",
-      "riskPass": true,
-      "suggestedShares": 13,
-      "entry": 326.57,
-      "stop": 315.14,
-      "target": 347.14,
-      "reasons": [
-        "波動較小",
-        "今日下跌",
-        "成交量較大",
-        "利多關鍵字 ×1",
-        "小幅下跌",
-        "新聞淨利多 +1",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "Stock Market Today, Dec. 16: Stocks Rebound as Chipmakers Rally on U.S.-China Trade Hopes",
-        "Opinion: “Apple Underperforms” in 2027, per Ed Elson. Is Its Premium Multiple Finally the Problem?"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
@@ -2593,47 +2588,6 @@
     },
     {
       "rank": 31,
-      "symbol": "TSLA",
-      "name": "Tesla, Inc.",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-16",
-      "price": 363.56,
-      "changePct": -0.72,
-      "volume": 27153540,
-      "scores": {
-        "scout": 45,
-        "news": 62,
-        "sentiment": 56,
-        "composite": 54
-      },
-      "decision": "reduce",
-      "action": "reduce",
-      "decisionText": "縮小部位執行",
-      "riskPass": true,
-      "suggestedShares": 11,
-      "entry": 363.56,
-      "stop": 350.84,
-      "target": 386.46,
-      "reasons": [
-        "波動較小",
-        "今日下跌",
-        "成交量較大",
-        "利多關鍵字 ×1",
-        "小幅下跌",
-        "新聞淨利多 +1",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
-        "Tesla kicks off regulatory push to bring robotaxi service to California"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "只建議縮小，自動不進場"
-    },
-    {
-      "rank": 32,
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
       "sources": [
@@ -2668,6 +2622,48 @@
       "headlines": [
         "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
         "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 32,
+      "symbol": "XOM",
+      "name": "ExxonMobil Holdings Corporation",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-16",
+      "price": 146.9,
+      "changePct": 0.18,
+      "volume": 20281491,
+      "scores": {
+        "scout": 58,
+        "news": 50,
+        "sentiment": 53,
+        "composite": 54
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 29,
+      "entry": 146.9,
+      "stop": 141.76,
+      "target": 156.15,
+      "reasons": [
+        "波動較小",
+        "今日上漲",
+        "成交量較大",
+        "利多關鍵字 ×1",
+        "利空關鍵字 ×1",
+        "幾乎平盤",
+        "新聞極性中性",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "5 Energy Stocks Hedge Funds Are Buying Hand Over Fist Before 2027",
+        "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
@@ -2711,47 +2707,6 @@
     },
     {
       "rank": 34,
-      "symbol": "LLY",
-      "name": "Eli Lilly and Company",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-16",
-      "price": 1331.11,
-      "changePct": -1.21,
-      "volume": 3190265,
-      "scores": {
-        "scout": 40,
-        "news": 62,
-        "sentiment": 52,
-        "composite": 51
-      },
-      "decision": "skip",
-      "action": "reject",
-      "decisionText": "拒絕：綜合分數偏低",
-      "riskPass": true,
-      "suggestedShares": 3,
-      "entry": 1331.11,
-      "stop": 1284.52,
-      "target": 1414.97,
-      "reasons": [
-        "波動較小",
-        "今日下跌",
-        "成交量尚可",
-        "利多關鍵字 ×1",
-        "小幅下跌",
-        "新聞淨利多 +1",
-        "成交量偏高"
-      ],
-      "headlines": [
-        "Hims & Hers Health vs. Intuitive Surgical: Here's the Stock I'd Favor for 2027 and Beyond",
-        "Eli Lilly's Latest Clinical Win Is Surprisingly Good News for Pfizer"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "拒絕：綜合分數偏低"
-    },
-    {
-      "rank": 35,
       "symbol": "JPM",
       "name": "JP Morgan Chase & Co.",
       "sources": [
@@ -2779,20 +2734,21 @@
         "波動較小",
         "今日上漲",
         "成交量較大",
-        "利空關鍵字 ×1",
+        "利多關鍵字 ×1",
+        "利空關鍵字 ×2",
         "小幅上漲",
         "新聞淨利空 -1",
         "成交量明顯放大"
       ],
       "headlines": [
-        "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks",
-        "GRAIL Launches Public Offering of Shares, Warrants"
+        "The S&P 500 Is Fighting to Stay Positive for 2026 and Joe Terranova Sees One Source of Selling Pressure Fading",
+        "Trump Wasn't Immune To Debanking, DOJ Says. Five Banking Giants Named In Federal Probe."
       ],
       "outcome": "skipped",
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
-      "rank": 36,
+      "rank": 35,
       "symbol": "SPCX",
       "name": "Space Exploration Technologies ",
       "sources": [
@@ -2825,55 +2781,54 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "Half of Broadcom's revenue came from five customers last year",
-        "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports"
+        "SpaceX And Broadcom Are Reportedly Building AI Chip That Could Arrive As Early As 2028 In Fresh Blow To Nvidia",
+        "SpaceX Is Developing AI Chips With Broadcom, Report Says. The Risk for Nvidia."
       ],
       "outcome": "skipped",
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
-      "rank": 37,
-      "symbol": "XOM",
-      "name": "ExxonMobil Holdings Corporation",
+      "rank": 36,
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
       "sources": [
         "watch"
       ],
       "session": "2026-12-16",
-      "price": 146.9,
-      "changePct": 0.18,
-      "volume": 20281491,
+      "price": 363.56,
+      "changePct": -0.72,
+      "volume": 27153540,
       "scores": {
-        "scout": 58,
-        "news": 38,
-        "sentiment": 47,
+        "scout": 45,
+        "news": 50,
+        "sentiment": 50,
         "composite": 48
       },
       "decision": "skip",
       "action": "reject",
       "decisionText": "拒絕：綜合分數偏低",
       "riskPass": true,
-      "suggestedShares": 29,
-      "entry": 146.9,
-      "stop": 141.76,
-      "target": 156.15,
+      "suggestedShares": 11,
+      "entry": 363.56,
+      "stop": 350.84,
+      "target": 386.46,
       "reasons": [
         "波動較小",
-        "今日上漲",
+        "今日下跌",
         "成交量較大",
-        "利空關鍵字 ×1",
-        "幾乎平盤",
-        "新聞淨利空 -1",
+        "小幅下跌",
+        "新聞極性中性",
         "成交量明顯放大"
       ],
       "headlines": [
-        "Sector Rotation Alert: 5 Reliable Dividend Stocks Hedge Funds Are Piling Into",
-        "Exxon Mobil Stocks Move Lower After Signing Iraq Term Sheet for Majnoon Oilfield"
+        "Dow Jones Futures: AI Leads Market Bounce With Micron Earnings, Lutnick Testimony Due; Tesla's Big California Move",
+        "Meta Reportedly Plans To Set Monthly AI Limits To Curb Compute Costs"
       ],
       "outcome": "skipped",
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
-      "rank": 38,
+      "rank": 37,
       "symbol": "UNH",
       "name": "UnitedHealth Group Incorporated",
       "sources": [
@@ -2914,7 +2869,7 @@
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
-      "rank": 39,
+      "rank": 38,
       "symbol": "HD",
       "name": "Home Depot, Inc. (The)",
       "sources": [
@@ -2949,6 +2904,46 @@
       "headlines": [
         "Sector Rotation Alert: 10 Reliable Dividend Stocks Hedge Funds Are Piling Into",
         "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "拒絕：綜合分數偏低"
+    },
+    {
+      "rank": 39,
+      "symbol": "LLY",
+      "name": "Eli Lilly and Company",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-16",
+      "price": 1331.11,
+      "changePct": -1.21,
+      "volume": 3190265,
+      "scores": {
+        "scout": 40,
+        "news": 50,
+        "sentiment": 46,
+        "composite": 45
+      },
+      "decision": "skip",
+      "action": "reject",
+      "decisionText": "拒絕：綜合分數偏低",
+      "riskPass": true,
+      "suggestedShares": 3,
+      "entry": 1331.11,
+      "stop": 1284.52,
+      "target": 1414.97,
+      "reasons": [
+        "波動較小",
+        "今日下跌",
+        "成交量尚可",
+        "小幅下跌",
+        "新聞極性中性",
+        "成交量偏高"
+      ],
+      "headlines": [
+        "Foghorn Therapeutics Receives Termination Notice for Eli Lilly Collaboration Agreement",
+        "Eli Lilly (LLY) Stock Declines While Market Improves: Some Information for Investors"
       ],
       "outcome": "skipped",
       "outcomeText": "拒絕：綜合分數偏低"
@@ -2994,7 +2989,7 @@
       "outcomeText": "拒絕：綜合分數偏低"
     }
   ],
-  "lastRankingAt": "2026-12-16T22:43:46.380Z",
+  "lastRankingAt": "2026-12-17T00:59:08.367Z",
   "stats": {
     "closedCount": 28,
     "wins": 11,
