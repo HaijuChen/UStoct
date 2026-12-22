@@ -10,49 +10,24 @@
   },
   "initialCapital": 10000,
   "cash": 9.43,
-  "equity": 10417.52,
+  "equity": 10420.48,
   "marketSession": "2026-12-22",
   "lastRun": {
-    "at": "2026-12-22T20:59:16.404Z",
-    "taipei": "2026/12/23（週三） 04:59",
+    "at": "2026-12-22T23:54:47.929Z",
+    "taipei": "2026/12/23（週三） 07:54",
     "status": "ok",
     "mode": "auto",
     "reason": "已更新 2026-12-22 的模擬帳本。",
     "marketSession": "2026-12-22",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 7850,
-    "opened": [
-      "BEKE",
-      "AMRX"
-    ],
-    "closed": [
-      {
-        "symbol": "IONQ",
-        "reason": "stop",
-        "pnl": -223.88
-      },
-      {
-        "symbol": "RBLX",
-        "reason": "stop",
-        "pnl": -147.42
-      },
-      {
-        "symbol": "AGLT",
-        "reason": "stop",
-        "pnl": -0.74
-      }
-    ],
+    "durationMs": 4182,
+    "opened": [],
+    "closed": [],
     "scanned": 40,
     "failed": []
   },
   "nextRuns": [
-    {
-      "at": "2026-12-22T21:15:00.000Z",
-      "taipei": "2026/12/23（週三） 05:15",
-      "label": "收盤後",
-      "id": "after"
-    },
     {
       "at": "2026-12-23T15:30:00.000Z",
       "taipei": "2026/12/23（週三） 23:30",
@@ -64,6 +39,12 @@
       "taipei": "2026/12/24（週四） 03:30",
       "label": "收盤前",
       "id": "preclose"
+    },
+    {
+      "at": "2026-12-23T21:15:00.000Z",
+      "taipei": "2026/12/24（週四） 05:15",
+      "label": "收盤後",
+      "id": "after"
     }
   ],
   "openPositions": [
@@ -90,8 +71,8 @@
         "新聞淨利多 +3",
         "成交量明顯放大"
       ],
-      "lastPrice": 134.855,
-      "lastPriceTime": "2026-12-22T20:59:16.404Z",
+      "lastPrice": 134.93,
+      "lastPriceTime": "2026-12-22T23:54:47.929Z",
       "daysHeld": 4
     },
     {
@@ -118,7 +99,7 @@
         "成交量偏高"
       ],
       "lastPrice": 19,
-      "lastPriceTime": "2026-12-22T20:59:16.404Z",
+      "lastPriceTime": "2026-12-22T23:54:47.929Z",
       "daysHeld": 1
     },
     {
@@ -143,8 +124,8 @@
         "強勢上漲 ≥5%",
         "新聞淨利多 +2"
       ],
-      "lastPrice": 22.95,
-      "lastPriceTime": "2026-12-22T20:59:16.404Z",
+      "lastPrice": 22.96,
+      "lastPriceTime": "2026-12-22T23:54:47.929Z",
       "daysHeld": 1
     }
   ],
@@ -1761,6 +1742,13 @@
       "session": "2026-12-22",
       "equity": 10417.52,
       "cash": 9.43
+    },
+    {
+      "t": "2026-12-22T23:54:47.929Z",
+      "taipei": "2026/12/23（週三） 07:54",
+      "session": "2026-12-22",
+      "equity": 10420.48,
+      "cash": 9.43
     }
   ],
   "lastRanking": [
@@ -1773,8 +1761,8 @@
       ],
       "session": "2026-12-22",
       "price": 19,
-      "changePct": 5.41,
-      "volume": 5224292,
+      "changePct": 5.44,
+      "volume": 7163353,
       "scores": {
         "scout": 88,
         "news": 86,
@@ -1785,9 +1773,9 @@
       "action": "approve",
       "decisionText": "批准執行",
       "riskPass": true,
-      "suggestedShares": 223,
+      "suggestedShares": 227,
       "entry": 19,
-      "stop": 18.33,
+      "stop": 18.34,
       "target": 20.19,
       "reasons": [
         "單日波動 ≥5%",
@@ -1802,9 +1790,8 @@
         "Asian Equities Traded in the US as American Depositary Receipts Fall in Tuesday Trading",
         "Best Growth Stocks to Buy for December 16th"
       ],
-      "outcome": "opened",
-      "outcomeText": "已開倉",
-      "shares": 223
+      "outcome": "skipped",
+      "outcomeText": "已有持倉"
     },
     {
       "rank": 2,
@@ -1814,9 +1801,9 @@
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 22.95,
-      "changePct": 5.08,
-      "volume": 1950792,
+      "price": 22.96,
+      "changePct": 5.13,
+      "volume": 2498436,
       "scores": {
         "scout": 83,
         "news": 74,
@@ -1828,9 +1815,9 @@
       "decisionText": "批准執行",
       "riskPass": true,
       "suggestedShares": 187,
-      "entry": 22.95,
-      "stop": 22.15,
-      "target": 24.39,
+      "entry": 22.96,
+      "stop": 22.16,
+      "target": 24.4,
       "reasons": [
         "單日波動 ≥5%",
         "今日上漲",
@@ -1843,9 +1830,8 @@
         "Oppenheimer Raises Price Target on Amneal Pharmaceuticals to $30 From $27",
         "Amneal: 3 Key Takeaways for Long-Term Investors"
       ],
-      "outcome": "opened",
-      "outcomeText": "已開倉",
-      "shares": 169
+      "outcome": "skipped",
+      "outcomeText": "已有持倉"
     },
     {
       "rank": 3,
@@ -1855,9 +1841,9 @@
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 61.52,
-      "changePct": 6.1,
-      "volume": 28948423,
+      "price": 61.51,
+      "changePct": 6.09,
+      "volume": 37245170,
       "scores": {
         "scout": 88,
         "news": 62,
@@ -1869,9 +1855,9 @@
       "decisionText": "批准執行",
       "riskPass": true,
       "suggestedShares": 69,
-      "entry": 61.52,
+      "entry": 61.51,
       "stop": 59.36,
-      "target": 65.39,
+      "target": 65.38,
       "reasons": [
         "單日波動 ≥5%",
         "今日上漲",
@@ -1882,8 +1868,8 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "Satoshi's untouched $50B fortune could take 270 years to crack: Saylor",
-        "Tom Lee Reiterates That Bitmine Is Done Buying Ethereum"
+        "Crypto stocks rally as Bitcoin jumps on Anthropic quantum research",
+        "Roundhill Announces Reverse Split of MSTW ETF"
       ],
       "outcome": "skipped",
       "outcomeText": "現金不足一手"
@@ -1896,9 +1882,9 @@
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 669.78,
-      "changePct": 1.64,
-      "volume": 1499544,
+      "price": 669.88,
+      "changePct": 1.65,
+      "volume": 2764893,
       "scores": {
         "scout": 68,
         "news": 86,
@@ -1910,9 +1896,9 @@
       "decisionText": "批准執行",
       "riskPass": true,
       "suggestedShares": 6,
-      "entry": 669.77,
-      "stop": 646.33,
-      "target": 711.98,
+      "entry": 669.88,
+      "stop": 646.43,
+      "target": 712.09,
       "reasons": [
         "有一定波動",
         "今日上漲",
@@ -1922,64 +1908,23 @@
         "新聞淨利多 +3"
       ],
       "headlines": [
-        "Mastercard, Adobe Bullish on Holiday Sales Trends",
-        "A $122 Billion Fund Bought These 3 Stocks Last Quarter"
+        "Michael Burry Buys More Of These Retail Consumer And Fintech Stocks, While Separate Data Shows Best Holiday Sales Since 2022",
+        "Why the Market Dipped But MasterCard (MA) Gained Today"
       ],
       "outcome": "skipped",
       "outcomeText": "現金不足一手"
     },
     {
       "rank": 5,
-      "symbol": "AMZN",
-      "name": "Amazon.com, Inc.",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-22",
-      "price": 272.76,
-      "changePct": 1.16,
-      "volume": 23239616,
-      "scores": {
-        "scout": 58,
-        "news": 86,
-        "sentiment": 74,
-        "composite": 73
-      },
-      "decision": "buy",
-      "action": "approve",
-      "decisionText": "批准執行",
-      "riskPass": true,
-      "suggestedShares": 15,
-      "entry": 272.75,
-      "stop": 263.21,
-      "target": 289.94,
-      "reasons": [
-        "波動較小",
-        "今日上漲",
-        "成交量較大",
-        "利多關鍵字 ×3",
-        "小幅上漲",
-        "新聞淨利多 +3",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait",
-        "BofA Raises Vistra Stock Target Twice in Two Days to $215"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "現金不足一手"
-    },
-    {
-      "rank": 6,
       "symbol": "VSNT",
       "name": "Versant Media Group, Inc.",
       "sources": [
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 41.49,
-      "changePct": 5.48,
-      "volume": 3321257,
+      "price": 41.52,
+      "changePct": 5.57,
+      "volume": 3796772,
       "scores": {
         "scout": 83,
         "news": 62,
@@ -1991,9 +1936,9 @@
       "decisionText": "批准執行",
       "riskPass": true,
       "suggestedShares": 103,
-      "entry": 41.48,
-      "stop": 40.03,
-      "target": 44.1,
+      "entry": 41.52,
+      "stop": 40.07,
+      "target": 44.13,
       "reasons": [
         "單日波動 ≥5%",
         "今日上漲",
@@ -2011,16 +1956,16 @@
       "outcomeText": "現金不足一手"
     },
     {
-      "rank": 7,
-      "symbol": "EXE",
-      "name": "Expand Energy Corporation",
+      "rank": 6,
+      "symbol": "IQMX",
+      "name": "IQM Quantum Computers Oyj",
       "sources": [
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 85.95,
-      "changePct": 5.03,
-      "volume": 2585361,
+      "price": 14.33,
+      "changePct": 5.91,
+      "volume": 1059171,
       "scores": {
         "scout": 83,
         "news": 62,
@@ -2031,10 +1976,10 @@
       "action": "approve",
       "decisionText": "批准執行",
       "riskPass": true,
-      "suggestedShares": 50,
-      "entry": 85.94,
-      "stop": 82.94,
-      "target": 91.35,
+      "suggestedShares": 300,
+      "entry": 14.33,
+      "stop": 13.83,
+      "target": 15.23,
       "reasons": [
         "單日波動 ≥5%",
         "今日上漲",
@@ -2044,23 +1989,23 @@
         "新聞淨利多 +1"
       ],
       "headlines": [
-        "Expand Energy (EXE) Stock May Be A Bargain As Board LNG News Lands",
-        "Mizuho Adjusts Price Target on Expand Energy to $107 From $138"
+        "IQM Quantum Computers Plc’s Financial Calendar for 2027",
+        "European Equities Traded in the US as American Depositary Receipts Advance Tuesday"
       ],
       "outcome": "skipped",
       "outcomeText": "現金不足一手"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "symbol": "LLY",
       "name": "Eli Lilly and Company",
       "sources": [
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 1321.27,
-      "changePct": 0.52,
-      "volume": 1460720,
+      "price": 1321.72,
+      "changePct": 0.55,
+      "volume": 2187053,
       "scores": {
         "scout": 53,
         "news": 86,
@@ -2072,9 +2017,9 @@
       "decisionText": "縮小部位執行",
       "riskPass": true,
       "suggestedShares": 3,
-      "entry": 1321.27,
-      "stop": 1275.03,
-      "target": 1404.5,
+      "entry": 1321.72,
+      "stop": 1275.46,
+      "target": 1404.99,
       "reasons": [
         "波動較小",
         "今日上漲",
@@ -2091,95 +2036,57 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 9,
-      "symbol": "GPOR",
-      "name": "Gulfport Energy Corporation",
+      "rank": 8,
+      "symbol": "EXE",
+      "name": "Expand Energy Corporation",
       "sources": [
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 148.81,
-      "changePct": 5.03,
-      "volume": 151551,
+      "price": 85.89,
+      "changePct": 4.96,
+      "volume": 3429195,
       "scores": {
-        "scout": 78,
+        "scout": 75,
         "news": 62,
-        "sentiment": 65,
+        "sentiment": 66,
         "composite": 68
       },
-      "decision": "buy",
-      "action": "approve",
-      "decisionText": "批准執行",
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
       "riskPass": true,
-      "suggestedShares": 28,
-      "entry": 148.81,
-      "stop": 143.6,
-      "target": 158.19,
+      "suggestedShares": 49,
+      "entry": 85.89,
+      "stop": 82.88,
+      "target": 91.31,
       "reasons": [
-        "單日波動 ≥5%",
+        "單日波動 ≥3%",
         "今日上漲",
-        "利多關鍵字 ×2",
-        "利空關鍵字 ×1",
-        "強勢上漲 ≥5%",
-        "新聞淨利多 +1"
-      ],
-      "headlines": [
-        "Analyst roundup: what comments told investors about the market this week",
-        "Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "現金不足一手"
-    },
-    {
-      "rank": 10,
-      "symbol": "IQMX",
-      "name": "IQM Quantum Computers Oyj",
-      "sources": [
-        "gainer"
-      ],
-      "session": "2026-12-22",
-      "price": 14.4,
-      "changePct": 6.43,
-      "volume": 969498,
-      "scores": {
-        "scout": 78,
-        "news": 62,
-        "sentiment": 65,
-        "composite": 68
-      },
-      "decision": "buy",
-      "action": "approve",
-      "decisionText": "批准執行",
-      "riskPass": true,
-      "suggestedShares": 300,
-      "entry": 14.4,
-      "stop": 13.9,
-      "target": 15.3,
-      "reasons": [
-        "單日波動 ≥5%",
-        "今日上漲",
+        "成交量尚可",
         "利多關鍵字 ×1",
-        "強勢上漲 ≥5%",
-        "新聞淨利多 +1"
+        "明顯上漲 ≥3%",
+        "新聞淨利多 +1",
+        "成交量偏高"
       ],
       "headlines": [
-        "IQM Quantum Computers Plc’s Financial Calendar for 2027",
-        "European Equities Traded in the US as American Depositary Receipts Advance Tuesday"
+        "Expand Energy (EXE) Stock May Be A Bargain As Board LNG News Lands",
+        "Mizuho Adjusts Price Target on Expand Energy to $107 From $138"
       ],
       "outcome": "skipped",
-      "outcomeText": "現金不足一手"
+      "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 11,
+      "rank": 9,
       "symbol": "RRC",
       "name": "Range Resources Corporation",
       "sources": [
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 47.58,
-      "changePct": 4.57,
-      "volume": 2051291,
+      "price": 47.59,
+      "changePct": 4.59,
+      "volume": 2421807,
       "scores": {
         "scout": 75,
         "news": 62,
@@ -2191,9 +2098,9 @@
       "decisionText": "縮小部位執行",
       "riskPass": true,
       "suggestedShares": 89,
-      "entry": 47.58,
-      "stop": 45.91,
-      "target": 50.59,
+      "entry": 47.59,
+      "stop": 45.92,
+      "target": 50.6,
       "reasons": [
         "單日波動 ≥3%",
         "今日上漲",
@@ -2211,7 +2118,7 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 12,
+      "rank": 10,
       "symbol": "USAR",
       "name": "USA Rare Earth, Inc.",
       "sources": [
@@ -2220,8 +2127,8 @@
       ],
       "session": "2026-12-22",
       "price": 5.58,
-      "changePct": 7.21,
-      "volume": 58020106,
+      "changePct": 7.31,
+      "volume": 60586365,
       "scores": {
         "scout": 88,
         "news": 50,
@@ -2235,7 +2142,7 @@
       "suggestedShares": 749,
       "entry": 5.58,
       "stop": 5.38,
-      "target": 5.93,
+      "target": 5.94,
       "reasons": [
         "單日波動 ≥5%",
         "今日上漲",
@@ -2254,16 +2161,56 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 13,
+      "rank": 11,
+      "symbol": "GPOR",
+      "name": "Gulfport Energy Corporation",
+      "sources": [
+        "gainer"
+      ],
+      "session": "2026-12-22",
+      "price": 148.48,
+      "changePct": 4.8,
+      "volume": 215159,
+      "scores": {
+        "scout": 70,
+        "news": 62,
+        "sentiment": 62,
+        "composite": 65
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 28,
+      "entry": 148.48,
+      "stop": 143.28,
+      "target": 157.84,
+      "reasons": [
+        "單日波動 ≥3%",
+        "今日上漲",
+        "利多關鍵字 ×2",
+        "利空關鍵字 ×1",
+        "明顯上漲 ≥3%",
+        "新聞淨利多 +1"
+      ],
+      "headlines": [
+        "Analyst roundup: what comments told investors about the market this week",
+        "Wayfair upgraded, Hasbro downgraded: Wall Street's top analyst calls"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 12,
       "symbol": "WIX",
       "name": "Wix.com Ltd.",
       "sources": [
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 60.65,
-      "changePct": 4.93,
-      "volume": 742363,
+      "price": 60.54,
+      "changePct": 4.74,
+      "volume": 849890,
       "scores": {
         "scout": 70,
         "news": 62,
@@ -2275,9 +2222,9 @@
       "decisionText": "縮小部位執行",
       "riskPass": true,
       "suggestedShares": 70,
-      "entry": 60.65,
-      "stop": 58.53,
-      "target": 64.47,
+      "entry": 60.54,
+      "stop": 58.42,
+      "target": 64.36,
       "reasons": [
         "單日波動 ≥3%",
         "今日上漲",
@@ -2294,42 +2241,83 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 14,
-      "symbol": "AVGO",
-      "name": "Broadcom Inc.",
+      "rank": 13,
+      "symbol": "V",
+      "name": "Visa Inc.",
       "sources": [
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 388.75,
-      "changePct": -2.76,
-      "volume": 16093742,
+      "price": 438.72,
+      "changePct": 1.39,
+      "volume": 4219092,
       "scores": {
-        "scout": 60,
+        "scout": 53,
         "news": 74,
-        "sentiment": 58,
+        "sentiment": 64,
         "composite": 64
       },
       "decision": "reduce",
       "action": "reduce",
       "decisionText": "縮小部位執行",
       "riskPass": true,
-      "suggestedShares": 11,
-      "entry": 388.75,
-      "stop": 375.14,
-      "target": 413.25,
+      "suggestedShares": 9,
+      "entry": 438.72,
+      "stop": 423.36,
+      "target": 466.37,
       "reasons": [
-        "有一定波動",
-        "今日下跌",
-        "成交量較大",
+        "波動較小",
+        "今日上漲",
+        "成交量尚可",
         "利多關鍵字 ×2",
-        "明顯下跌",
+        "小幅上漲",
         "新聞淨利多 +2",
-        "成交量明顯放大"
+        "成交量偏高"
       ],
       "headlines": [
-        "Has iShares DYNF Earned Its Higher Fee?",
-        "What You Really Own In The HACK Cybersecurity ETF"
+        "Visa (V) Advances While Market Declines: Some Information for Investors",
+        "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 14,
+      "symbol": "KBR",
+      "name": "KBR, Inc.",
+      "sources": [
+        "gainer"
+      ],
+      "session": "2026-12-22",
+      "price": 37.88,
+      "changePct": 5.87,
+      "volume": 3782956,
+      "scores": {
+        "scout": 83,
+        "news": 50,
+        "sentiment": 55,
+        "composite": 63
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 112,
+      "entry": 37.88,
+      "stop": 36.55,
+      "target": 40.27,
+      "reasons": [
+        "單日波動 ≥5%",
+        "今日上漲",
+        "成交量尚可",
+        "強勢上漲 ≥5%",
+        "新聞極性中性",
+        "成交量偏高",
+        "⚠ 大漲但新聞支撐不足"
+      ],
+      "headlines": [
+        "SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes",
+        "SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
@@ -2342,9 +2330,9 @@
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 330.37,
-      "changePct": 0.86,
-      "volume": 1702925,
+      "price": 330.44,
+      "changePct": 0.88,
+      "volume": 2701936,
       "scores": {
         "scout": 53,
         "news": 74,
@@ -2356,9 +2344,9 @@
       "decisionText": "縮小部位執行",
       "riskPass": true,
       "suggestedShares": 12,
-      "entry": 330.37,
-      "stop": 318.81,
-      "target": 351.18,
+      "entry": 330.44,
+      "stop": 318.87,
+      "target": 351.27,
       "reasons": [
         "波動較小",
         "今日上漲",
@@ -2376,55 +2364,15 @@
     },
     {
       "rank": 16,
-      "symbol": "V",
-      "name": "Visa Inc.",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-22",
-      "price": 438.61,
-      "changePct": 1.36,
-      "volume": 2746672,
-      "scores": {
-        "scout": 53,
-        "news": 74,
-        "sentiment": 60,
-        "composite": 62
-      },
-      "decision": "reduce",
-      "action": "reduce",
-      "decisionText": "縮小部位執行",
-      "riskPass": true,
-      "suggestedShares": 9,
-      "entry": 438.61,
-      "stop": 423.25,
-      "target": 466.24,
-      "reasons": [
-        "波動較小",
-        "今日上漲",
-        "成交量尚可",
-        "利多關鍵字 ×2",
-        "小幅上漲",
-        "新聞淨利多 +2"
-      ],
-      "headlines": [
-        "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
-        "Holiday Retail Spending Growth Hits 4-Year High, Mastercard Says"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "只建議縮小，自動不進場"
-    },
-    {
-      "rank": 17,
       "symbol": "DHT",
       "name": "DHT Holdings, Inc.",
       "sources": [
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 23.47,
-      "changePct": 4.52,
-      "volume": 3285911,
+      "price": 23.48,
+      "changePct": 4.59,
+      "volume": 3706951,
       "scores": {
         "scout": 75,
         "news": 50,
@@ -2436,9 +2384,9 @@
       "decisionText": "縮小部位執行",
       "riskPass": true,
       "suggestedShares": 182,
-      "entry": 23.46,
-      "stop": 22.64,
-      "target": 24.95,
+      "entry": 23.48,
+      "stop": 22.66,
+      "target": 24.96,
       "reasons": [
         "單日波動 ≥3%",
         "今日上漲",
@@ -2455,56 +2403,16 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 18,
-      "symbol": "KBR",
-      "name": "KBR, Inc.",
-      "sources": [
-        "gainer"
-      ],
-      "session": "2026-12-22",
-      "price": 37.8,
-      "changePct": 5.63,
-      "volume": 2991536,
-      "scores": {
-        "scout": 83,
-        "news": 50,
-        "sentiment": 51,
-        "composite": 61
-      },
-      "decision": "reduce",
-      "action": "reduce",
-      "decisionText": "縮小部位執行",
-      "riskPass": true,
-      "suggestedShares": 112,
-      "entry": 37.8,
-      "stop": 36.47,
-      "target": 40.18,
-      "reasons": [
-        "單日波動 ≥5%",
-        "今日上漲",
-        "成交量尚可",
-        "強勢上漲 ≥5%",
-        "新聞極性中性",
-        "⚠ 大漲但新聞支撐不足"
-      ],
-      "headlines": [
-        "SS&C, Miami International, KBR rise on S&P MidCap 400 and SmallCap 600 changes",
-        "SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "只建議縮小，自動不進場"
-    },
-    {
-      "rank": 19,
+      "rank": 17,
       "symbol": "TREX",
       "name": "Trex Company, Inc.",
       "sources": [
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 51.48,
-      "changePct": 6.02,
-      "volume": 1953223,
+      "price": 51.55,
+      "changePct": 6.18,
+      "volume": 2448270,
       "scores": {
         "scout": 83,
         "news": 50,
@@ -2515,10 +2423,10 @@
       "action": "reduce",
       "decisionText": "縮小部位執行",
       "riskPass": true,
-      "suggestedShares": 82,
-      "entry": 51.48,
-      "stop": 49.67,
-      "target": 54.72,
+      "suggestedShares": 83,
+      "entry": 51.55,
+      "stop": 49.75,
+      "target": 54.79,
       "reasons": [
         "單日波動 ≥5%",
         "今日上漲",
@@ -2535,16 +2443,16 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 20,
+      "rank": 18,
       "symbol": "XOM",
       "name": "ExxonMobil Holdings Corporation",
       "sources": [
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 158.72,
-      "changePct": 1.81,
-      "volume": 9313391,
+      "price": 158.67,
+      "changePct": 1.78,
+      "volume": 13775830,
       "scores": {
         "scout": 73,
         "news": 50,
@@ -2555,10 +2463,10 @@
       "action": "reduce",
       "decisionText": "縮小部位執行",
       "riskPass": true,
-      "suggestedShares": 26,
-      "entry": 158.72,
-      "stop": 153.16,
-      "target": 168.73,
+      "suggestedShares": 27,
+      "entry": 158.67,
+      "stop": 153.12,
+      "target": 168.66,
       "reasons": [
         "有一定波動",
         "今日上漲",
@@ -2577,6 +2485,89 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
+      "rank": 19,
+      "symbol": "META",
+      "name": "Meta Platforms, Inc.",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-22",
+      "price": 732.04,
+      "changePct": 1.32,
+      "volume": 11948904,
+      "scores": {
+        "scout": 58,
+        "news": 62,
+        "sentiment": 62,
+        "composite": 61
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 5,
+      "entry": 732.04,
+      "stop": 706.42,
+      "target": 778.16,
+      "reasons": [
+        "波動較小",
+        "今日上漲",
+        "成交量較大",
+        "利多關鍵字 ×1",
+        "小幅上漲",
+        "新聞淨利多 +1",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "Why the Market Dipped But Meta Platforms (META) Gained Today",
+        "My 3 Top Magnificent Seven Stocks to Buy Ahead of 2027"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 20,
+      "symbol": "ANT",
+      "name": "Anthropic, PBC",
+      "sources": [
+        "active"
+      ],
+      "session": "2026-12-22",
+      "price": 137.85,
+      "changePct": -7.17,
+      "volume": 167075965,
+      "scores": {
+        "scout": 75,
+        "news": 62,
+        "sentiment": 44,
+        "composite": 60
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 31,
+      "entry": 137.85,
+      "stop": 133.03,
+      "target": 146.53,
+      "reasons": [
+        "單日波動 ≥5%",
+        "今日下跌",
+        "成交量較大",
+        "利多關鍵字 ×2",
+        "利空關鍵字 ×1",
+        "重挫 ≤-5%",
+        "新聞淨利多 +1",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "Anthropic publishes Claude’s notes on Bitcoin’s security",
+        "Zcash rallies 31% as Anthropic research puts quantum-resistant crypto in focus"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
       "rank": 21,
       "symbol": "MP",
       "name": "MP Materials Corp.",
@@ -2584,9 +2575,9 @@
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 40.78,
-      "changePct": 13.8,
-      "volume": 32522517,
+      "price": 40.83,
+      "changePct": 13.95,
+      "volume": 34098950,
       "scores": {
         "scout": 88,
         "news": 38,
@@ -2597,10 +2588,10 @@
       "action": "reduce",
       "decisionText": "縮小部位執行",
       "riskPass": true,
-      "suggestedShares": 105,
-      "entry": 40.77,
-      "stop": 39.35,
-      "target": 43.34,
+      "suggestedShares": 104,
+      "entry": 40.83,
+      "stop": 39.4,
+      "target": 43.4,
       "reasons": [
         "單日波動 ≥5%",
         "今日上漲",
@@ -2620,56 +2611,15 @@
     },
     {
       "rank": 22,
-      "symbol": "TSLA",
-      "name": "Tesla, Inc.",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-22",
-      "price": 392.07,
-      "changePct": 0.14,
-      "volume": 15958762,
-      "scores": {
-        "scout": 58,
-        "news": 62,
-        "sentiment": 59,
-        "composite": 60
-      },
-      "decision": "reduce",
-      "action": "reduce",
-      "decisionText": "縮小部位執行",
-      "riskPass": true,
-      "suggestedShares": 10,
-      "entry": 392.07,
-      "stop": 378.35,
-      "target": 416.77,
-      "reasons": [
-        "波動較小",
-        "今日上漲",
-        "成交量較大",
-        "利多關鍵字 ×1",
-        "幾乎平盤",
-        "新聞淨利多 +1",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "Morgan Stanley Sees 98% Upside for SpaceX Stock in AI Push",
-        "Tesla’s $8 Billion Chip Gamble: What Do Shareholders Get?"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "只建議縮小，自動不進場"
-    },
-    {
-      "rank": 23,
       "symbol": "DAO",
       "name": "Youdao, Inc.",
       "sources": [
         "gainer"
       ],
       "session": "2026-12-22",
-      "price": 17.93,
-      "changePct": 9.93,
-      "volume": 160118,
+      "price": 17.86,
+      "changePct": 9.5,
+      "volume": 164983,
       "scores": {
         "scout": 78,
         "news": 50,
@@ -2681,9 +2631,9 @@
       "decisionText": "縮小部位執行",
       "riskPass": true,
       "suggestedShares": 238,
-      "entry": 17.93,
-      "stop": 17.3,
-      "target": 19.06,
+      "entry": 17.86,
+      "stop": 17.23,
+      "target": 18.99,
       "reasons": [
         "單日波動 ≥5%",
         "今日上漲",
@@ -2699,57 +2649,98 @@
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 24,
-      "symbol": "COST",
-      "name": "Costco Wholesale Corporation",
+      "rank": 23,
+      "symbol": "PG",
+      "name": "Procter & Gamble Company (The)",
       "sources": [
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 1047.97,
-      "changePct": 1.69,
-      "volume": 1056675,
+      "price": 173.94,
+      "changePct": 0.51,
+      "volume": 7188351,
       "scores": {
-        "scout": 68,
-        "news": 50,
-        "sentiment": 52,
-        "composite": 57
+        "scout": 58,
+        "news": 62,
+        "sentiment": 58,
+        "composite": 59
       },
       "decision": "reduce",
       "action": "reduce",
       "decisionText": "縮小部位執行",
       "riskPass": true,
-      "suggestedShares": 4,
-      "entry": 1047.97,
-      "stop": 1011.3,
-      "target": 1113.99,
+      "suggestedShares": 24,
+      "entry": 173.94,
+      "stop": 167.85,
+      "target": 184.9,
       "reasons": [
-        "有一定波動",
+        "波動較小",
         "今日上漲",
-        "成交量尚可",
+        "成交量較大",
         "利多關鍵字 ×1",
-        "利空關鍵字 ×1",
-        "溫和上漲",
-        "新聞極性中性"
+        "小幅上漲",
+        "新聞淨利多 +1",
+        "成交量偏高"
       ],
       "headlines": [
-        "Costco shares big expansion plans as competition heats up",
-        "Costco says more Executive member benefits are coming"
+        "Nike's Dividend Is Under Pressure. Here Are 3 Dividend Stocks I'd Rather Own in 2027.",
+        "Valentino Appoints New Chief Financial Officer"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 24,
+      "symbol": "AVGO",
+      "name": "Broadcom Inc.",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-22",
+      "price": 388.94,
+      "changePct": -2.71,
+      "volume": 24454247,
+      "scores": {
+        "scout": 60,
+        "news": 62,
+        "sentiment": 52,
+        "composite": 58
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 11,
+      "entry": 388.94,
+      "stop": 375.33,
+      "target": 413.44,
+      "reasons": [
+        "有一定波動",
+        "今日下跌",
+        "成交量較大",
+        "利多關鍵字 ×1",
+        "明顯下跌",
+        "新聞淨利多 +1",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "Why does Broadcom (AVGO) Rank Among the Top 10 Most Valuable Companies in the World?",
+        "Stock Market Today, Dec. 22: Nvidia Slides After Congress Passes Tighter Chip-Export Rules"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
       "rank": 25,
-      "symbol": "META",
-      "name": "Meta Platforms, Inc.",
+      "symbol": "AMZN",
+      "name": "Amazon.com, Inc.",
       "sources": [
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 732.06,
-      "changePct": 1.32,
-      "volume": 9806734,
+      "price": 272.83,
+      "changePct": 1.19,
+      "volume": 39931937,
       "scores": {
         "scout": 58,
         "news": 50,
@@ -2760,10 +2751,10 @@
       "action": "reduce",
       "decisionText": "縮小部位執行",
       "riskPass": true,
-      "suggestedShares": 5,
-      "entry": 732.05,
-      "stop": 706.43,
-      "target": 778.18,
+      "suggestedShares": 15,
+      "entry": 272.83,
+      "stop": 263.28,
+      "target": 290.02,
       "reasons": [
         "波動較小",
         "今日上漲",
@@ -2773,14 +2764,96 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait",
-        "Anthropic's internal controls weren't enough to catch rogue AI agents, report says"
+        "5 Most Valuable Companies in the World Right Now",
+        "X Energy (XE) Plans 960 MW Small Modular Reactor Project At Beaver Valley"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
       "rank": 26,
+      "symbol": "JPM",
+      "name": "JP Morgan Chase & Co.",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-22",
+      "price": 307.5,
+      "changePct": 0.51,
+      "volume": 10755332,
+      "scores": {
+        "scout": 58,
+        "news": 50,
+        "sentiment": 56,
+        "composite": 55
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 13,
+      "entry": 307.5,
+      "stop": 296.74,
+      "target": 326.87,
+      "reasons": [
+        "波動較小",
+        "今日上漲",
+        "成交量較大",
+        "小幅上漲",
+        "新聞極性中性",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "Has IWD Kept Pace With The S&P 500?",
+        "First Tracks Biotherapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 27,
+      "symbol": "MSFT",
+      "name": "Microsoft Corporation",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-22",
+      "price": 458.91,
+      "changePct": 0.03,
+      "volume": 18166443,
+      "scores": {
+        "scout": 58,
+        "news": 50,
+        "sentiment": 53,
+        "composite": 54
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 9,
+      "entry": 458.91,
+      "stop": 442.85,
+      "target": 487.82,
+      "reasons": [
+        "波動較小",
+        "今日上漲",
+        "成交量較大",
+        "利多關鍵字 ×1",
+        "利空關鍵字 ×1",
+        "幾乎平盤",
+        "新聞極性中性",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "5 Most Valuable Companies in the World Right Now",
+        "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 28,
       "symbol": "NFLX",
       "name": "Netflix, Inc.",
       "sources": [
@@ -2788,8 +2861,8 @@
       ],
       "session": "2026-12-22",
       "price": 63.2,
-      "changePct": 0.2,
-      "volume": 22827964,
+      "changePct": 0.21,
+      "volume": 32200021,
       "scores": {
         "scout": 58,
         "news": 50,
@@ -2802,7 +2875,7 @@
       "riskPass": true,
       "suggestedShares": 67,
       "entry": 63.2,
-      "stop": 60.98,
+      "stop": 60.99,
       "target": 67.18,
       "reasons": [
         "波動較小",
@@ -2813,23 +2886,104 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "Netflix Earns More, So Why Did Its Stock Fall?",
-        "Netflix stock looks cheap, but there's a catch"
+        "3 Reasons Netflix Could Bounce Back in 2027",
+        "Netflix Earns More, So Why Did Its Stock Fall?"
       ],
       "outcome": "skipped",
       "outcomeText": "只建議縮小，自動不進場"
     },
     {
-      "rank": 27,
-      "symbol": "PG",
-      "name": "Procter & Gamble Company (The)",
+      "rank": 29,
+      "symbol": "TSLA",
+      "name": "Tesla, Inc.",
       "sources": [
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 174,
-      "changePct": 0.54,
-      "volume": 3534258,
+      "price": 392.16,
+      "changePct": 0.16,
+      "volume": 18297834,
+      "scores": {
+        "scout": 58,
+        "news": 50,
+        "sentiment": 53,
+        "composite": 54
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 10,
+      "entry": 392.16,
+      "stop": 378.43,
+      "target": 416.87,
+      "reasons": [
+        "波動較小",
+        "今日上漲",
+        "成交量較大",
+        "幾乎平盤",
+        "新聞極性中性",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
+        "Tesla applies for a permit to test its autonomous vehicles in California. Can it compete with Waymo and Zoox?"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 30,
+      "symbol": "NVDA",
+      "name": "NVIDIA Corporation",
+      "sources": [
+        "watch",
+        "active"
+      ],
+      "session": "2026-12-22",
+      "price": 134.93,
+      "changePct": -4.6,
+      "volume": 203071043,
+      "scores": {
+        "scout": 67,
+        "news": 50,
+        "sentiment": 42,
+        "composite": 53
+      },
+      "decision": "reduce",
+      "action": "reduce",
+      "decisionText": "縮小部位執行",
+      "riskPass": true,
+      "suggestedShares": 31,
+      "entry": 134.93,
+      "stop": 130.21,
+      "target": 143.43,
+      "reasons": [
+        "單日波動 ≥3%",
+        "今日下跌",
+        "成交量較大",
+        "大幅下跌",
+        "新聞極性中性",
+        "成交量明顯放大"
+      ],
+      "headlines": [
+        "Trump signals skepticism on chip export bill in WSJ interview",
+        "5 Most Valuable Companies in the World Right Now"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "只建議縮小，自動不進場"
+    },
+    {
+      "rank": 31,
+      "symbol": "BRK-B",
+      "name": "Berkshire Hathaway Inc. New",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-22",
+      "price": 584.17,
+      "changePct": 1.11,
+      "volume": 3726845,
       "scores": {
         "scout": 53,
         "news": 50,
@@ -2840,10 +2994,10 @@
       "action": "reject",
       "decisionText": "拒絕：綜合分數偏低",
       "riskPass": true,
-      "suggestedShares": 24,
-      "entry": 174,
-      "stop": 167.91,
-      "target": 184.95,
+      "suggestedShares": 7,
+      "entry": 584.17,
+      "stop": 563.72,
+      "target": 620.98,
       "reasons": [
         "波動較小",
         "今日上漲",
@@ -2857,94 +3011,56 @@
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
-      "rank": 28,
-      "symbol": "UNH",
-      "name": "UnitedHealth Group Incorporated",
+      "rank": 32,
+      "symbol": "COST",
+      "name": "Costco Wholesale Corporation",
       "sources": [
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 344.09,
-      "changePct": -1.33,
-      "volume": 3831821,
+      "price": 1047.7,
+      "changePct": 1.66,
+      "volume": 1785523,
       "scores": {
-        "scout": 40,
-        "news": 62,
-        "sentiment": 52,
+        "scout": 68,
+        "news": 38,
+        "sentiment": 46,
         "composite": 51
       },
       "decision": "skip",
       "action": "reject",
       "decisionText": "拒絕：綜合分數偏低",
       "riskPass": true,
-      "suggestedShares": 12,
-      "entry": 344.09,
-      "stop": 332.05,
-      "target": 365.76,
+      "suggestedShares": 4,
+      "entry": 1047.7,
+      "stop": 1011.03,
+      "target": 1113.71,
       "reasons": [
-        "波動較小",
-        "今日下跌",
-        "成交量尚可",
-        "利多關鍵字 ×2",
-        "利空關鍵字 ×1",
-        "小幅下跌",
-        "新聞淨利多 +1",
-        "成交量偏高"
-      ],
-      "headlines": [
-        "Does Membership Cuts Change The Bull Case For UnitedHealth Group Stock (UNH)?",
-        "Jim Cramer Names These 2 Healthcare Stocks He’d Own"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "拒絕：綜合分數偏低"
-    },
-    {
-      "rank": 29,
-      "symbol": "BRK-B",
-      "name": "Berkshire Hathaway Inc. New",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-22",
-      "price": 583.91,
-      "changePct": 1.07,
-      "volume": 2440096,
-      "scores": {
-        "scout": 53,
-        "news": 50,
-        "sentiment": 48,
-        "composite": 50
-      },
-      "decision": "skip",
-      "action": "reject",
-      "decisionText": "拒絕：綜合分數偏低",
-      "riskPass": true,
-      "suggestedShares": 7,
-      "entry": 583.91,
-      "stop": 563.47,
-      "target": 620.7,
-      "reasons": [
-        "波動較小",
+        "有一定波動",
         "今日上漲",
         "成交量尚可",
-        "小幅上漲",
-        "無足夠新聞參考"
+        "利空關鍵字 ×1",
+        "溫和上漲",
+        "新聞淨利空 -1"
       ],
-      "headlines": [],
+      "headlines": [
+        "Costco Wholesale (COST) Cuts Prices And Expands Wellness, Is The Premium Already Priced In?",
+        "Costco cutting prices on popular items after receiving tariff refunds"
+      ],
       "outcome": "skipped",
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
-      "rank": 30,
+      "rank": 33,
       "symbol": "AAPL",
       "name": "Apple Inc.",
       "sources": [
         "watch"
       ],
       "session": "2026-12-22",
-      "price": 341.47,
-      "changePct": -0.16,
-      "volume": 21310051,
+      "price": 341.54,
+      "changePct": -0.14,
+      "volume": 32482204,
       "scores": {
         "scout": 45,
         "news": 50,
@@ -2956,9 +3072,9 @@
       "decisionText": "拒絕：綜合分數偏低",
       "riskPass": true,
       "suggestedShares": 12,
-      "entry": 341.47,
-      "stop": 329.52,
-      "target": 362.98,
+      "entry": 341.54,
+      "stop": 329.59,
+      "target": 363.05,
       "reasons": [
         "波動較小",
         "今日下跌",
@@ -2970,64 +3086,23 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "How Wall Street legend Carl Icahn lost most of his $25B fortune — and the disastrous bets behind his downfall",
-        "Your 2026 RMD Is Due Dec. 31 and Missing It Costs 25%. These 2 ETFs Are Where the Money Goes After It Lands"
+        "5 Most Valuable Companies in the World Right Now",
+        "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch."
       ],
       "outcome": "skipped",
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
-      "rank": 31,
-      "symbol": "ANT",
-      "name": "Anthropic, PBC",
-      "sources": [
-        "active"
-      ],
-      "session": "2026-12-22",
-      "price": 137.98,
-      "changePct": -7.09,
-      "volume": 137617994,
-      "scores": {
-        "scout": 75,
-        "news": 38,
-        "sentiment": 33,
-        "composite": 49
-      },
-      "decision": "skip",
-      "action": "reject",
-      "decisionText": "拒絕：綜合分數偏低",
-      "riskPass": true,
-      "suggestedShares": 31,
-      "entry": 137.97,
-      "stop": 133.15,
-      "target": 146.66,
-      "reasons": [
-        "單日波動 ≥5%",
-        "今日下跌",
-        "成交量較大",
-        "利空關鍵字 ×1",
-        "重挫 ≤-5%",
-        "新聞淨利空 -1",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "OpenAI Could Go Public in 2027. 3 Ways to Get Exposure Before It Does",
-        "Anthropic's internal controls weren't enough to catch rogue AI agents, report says"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "拒絕：綜合分數偏低"
-    },
-    {
-      "rank": 32,
+      "rank": 34,
       "symbol": "IREN",
       "name": "IREN LIMITED",
       "sources": [
         "active"
       ],
       "session": "2026-12-22",
-      "price": 12.33,
-      "changePct": -8.7,
-      "volume": 71045057,
+      "price": 12.34,
+      "changePct": -8.59,
+      "volume": 76727091,
       "scores": {
         "scout": 75,
         "news": 38,
@@ -3039,8 +3114,8 @@
       "decisionText": "拒絕：綜合分數偏低",
       "riskPass": true,
       "suggestedShares": 348,
-      "entry": 12.32,
-      "stop": 11.89,
+      "entry": 12.34,
+      "stop": 11.91,
       "target": 13.11,
       "reasons": [
         "單日波動 ≥5%",
@@ -3059,16 +3134,16 @@
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
-      "rank": 33,
+      "rank": 35,
       "symbol": "SNDK",
       "name": "Sandisk Corporation",
       "sources": [
         "active"
       ],
       "session": "2026-12-22",
-      "price": 86.29,
-      "changePct": -6.05,
-      "volume": 72769453,
+      "price": 86.34,
+      "changePct": -6,
+      "volume": 83119602,
       "scores": {
         "scout": 75,
         "news": 38,
@@ -3080,9 +3155,9 @@
       "decisionText": "拒絕：綜合分數偏低",
       "riskPass": true,
       "suggestedShares": 49,
-      "entry": 86.29,
-      "stop": 83.27,
-      "target": 91.73,
+      "entry": 86.34,
+      "stop": 83.32,
+      "target": 91.78,
       "reasons": [
         "單日波動 ≥5%",
         "今日下跌",
@@ -3093,219 +3168,55 @@
         "成交量明顯放大"
       ],
       "headlines": [
-        "Sandisk's $88.9 Billion Backlog Is 91% of Its Entire Market Value",
-        "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "拒絕：綜合分數偏低"
-    },
-    {
-      "rank": 34,
-      "symbol": "SPCX",
-      "name": "Space Exploration Technologies ",
-      "sources": [
-        "active"
-      ],
-      "session": "2026-12-22",
-      "price": 150.31,
-      "changePct": -0.96,
-      "volume": 70091535,
-      "scores": {
-        "scout": 45,
-        "news": 50,
-        "sentiment": 50,
-        "composite": 48
-      },
-      "decision": "skip",
-      "action": "reject",
-      "decisionText": "拒絕：綜合分數偏低",
-      "riskPass": true,
-      "suggestedShares": 28,
-      "entry": 150.31,
-      "stop": 145.05,
-      "target": 159.78,
-      "reasons": [
-        "波動較小",
-        "今日下跌",
-        "成交量較大",
-        "小幅下跌",
-        "新聞極性中性",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry",
-        "SpaceX's Starship lands in Texas, completing first full recovery of orbital rocket"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "拒絕：綜合分數偏低"
-    },
-    {
-      "rank": 35,
-      "symbol": "JNJ",
-      "name": "Johnson & Johnson",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-22",
-      "price": 254.39,
-      "changePct": -0.02,
-      "volume": 3099990,
-      "scores": {
-        "scout": 40,
-        "news": 50,
-        "sentiment": 49,
-        "composite": 46
-      },
-      "decision": "skip",
-      "action": "reject",
-      "decisionText": "拒絕：綜合分數偏低",
-      "riskPass": true,
-      "suggestedShares": 16,
-      "entry": 254.38,
-      "stop": 245.48,
-      "target": 270.41,
-      "reasons": [
-        "波動較小",
-        "今日下跌",
-        "成交量尚可",
-        "利多關鍵字 ×1",
-        "利空關鍵字 ×1",
-        "幾乎平盤",
-        "新聞極性中性",
-        "成交量偏高"
-      ],
-      "headlines": [
-        "Sector Update: Healthcare Stocks Advance Late Afternoon",
-        "Your 2026 RMD Is Due Dec. 31 and Missing It Costs 25%. These 2 ETFs Are Where the Money Goes After It Lands"
+        "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+        "SanDisk Stock (SNDK) Looks Too Cheap Despite NAND Fears"
       ],
       "outcome": "skipped",
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
       "rank": 36,
-      "symbol": "JPM",
-      "name": "JP Morgan Chase & Co.",
+      "symbol": "INTC",
+      "name": "Intel Corporation",
       "sources": [
-        "watch"
+        "active"
       ],
       "session": "2026-12-22",
-      "price": 307.47,
-      "changePct": 0.5,
-      "volume": 3899603,
+      "price": 56.87,
+      "changePct": -3.94,
+      "volume": 86968741,
       "scores": {
-        "scout": 53,
+        "scout": 67,
         "news": 38,
-        "sentiment": 46,
-        "composite": 46
+        "sentiment": 36,
+        "composite": 47
       },
       "decision": "skip",
       "action": "reject",
       "decisionText": "拒絕：綜合分數偏低",
       "riskPass": true,
-      "suggestedShares": 13,
-      "entry": 307.47,
-      "stop": 296.71,
-      "target": 326.84,
+      "suggestedShares": 75,
+      "entry": 56.87,
+      "stop": 54.88,
+      "target": 60.45,
       "reasons": [
-        "波動較小",
-        "今日上漲",
-        "成交量尚可",
+        "單日波動 ≥3%",
+        "今日下跌",
+        "成交量較大",
         "利空關鍵字 ×1",
-        "小幅上漲",
+        "大幅下跌",
         "新聞淨利空 -1",
-        "成交量偏高"
+        "成交量明顯放大"
       ],
       "headlines": [
-        "Has iShares DYNF Earned Its Higher Fee?",
-        "Vanguard VIG or iShares DGRO? Your Mix Matters More"
+        "Why Tencent Holdings (SEHK:700) Is Getting Fresh Attention",
+        "Intel (INTC) Declines More Than Market: Some Information for Investors"
       ],
       "outcome": "skipped",
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
       "rank": 37,
-      "symbol": "GOOGL",
-      "name": "Alphabet Inc.",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-22",
-      "price": 289.8,
-      "changePct": -0.13,
-      "volume": 15464594,
-      "scores": {
-        "scout": 45,
-        "news": 38,
-        "sentiment": 47,
-        "composite": 43
-      },
-      "decision": "skip",
-      "action": "reject",
-      "decisionText": "拒絕：綜合分數偏低",
-      "riskPass": true,
-      "suggestedShares": 14,
-      "entry": 289.8,
-      "stop": 279.65,
-      "target": 308.06,
-      "reasons": [
-        "波動較小",
-        "今日下跌",
-        "成交量較大",
-        "利空關鍵字 ×1",
-        "幾乎平盤",
-        "新聞淨利空 -1",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "Anthropic's internal controls weren't enough to catch rogue AI agents, report says",
-        "Sector Update: Consumer"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "拒絕：綜合分數偏低"
-    },
-    {
-      "rank": 38,
-      "symbol": "MSFT",
-      "name": "Microsoft Corporation",
-      "sources": [
-        "watch"
-      ],
-      "session": "2026-12-22",
-      "price": 458.68,
-      "changePct": -0.02,
-      "volume": 11045027,
-      "scores": {
-        "scout": 45,
-        "news": 38,
-        "sentiment": 47,
-        "composite": 43
-      },
-      "decision": "skip",
-      "action": "reject",
-      "decisionText": "拒絕：綜合分數偏低",
-      "riskPass": true,
-      "suggestedShares": 9,
-      "entry": 458.68,
-      "stop": 442.63,
-      "target": 487.57,
-      "reasons": [
-        "波動較小",
-        "今日下跌",
-        "成交量較大",
-        "利空關鍵字 ×1",
-        "幾乎平盤",
-        "新聞淨利空 -1",
-        "成交量明顯放大"
-      ],
-      "headlines": [
-        "Meta (META) Is Spending Big on AI. I Think the Payoff Is Worth the Wait",
-        "Citi Reveals What Could Drive AI Stocks Higher in 2027"
-      ],
-      "outcome": "skipped",
-      "outcomeText": "拒絕：綜合分數偏低"
-    },
-    {
-      "rank": 39,
       "symbol": "GRAB",
       "name": "Grab Holdings Limited",
       "sources": [
@@ -3313,8 +3224,8 @@
       ],
       "session": "2026-12-22",
       "price": 2.71,
-      "changePct": 0.56,
-      "volume": 68918227,
+      "changePct": 0.74,
+      "volume": 80980240,
       "scores": {
         "scout": 58,
         "news": 26,
@@ -3325,10 +3236,10 @@
       "action": "reject",
       "decisionText": "拒絕：綜合分數偏低",
       "riskPass": true,
-      "suggestedShares": 1499,
+      "suggestedShares": 1666,
       "entry": 2.71,
-      "stop": 2.61,
-      "target": 2.88,
+      "stop": 2.62,
+      "target": 2.87,
       "reasons": [
         "波動較小",
         "今日上漲",
@@ -3346,49 +3257,131 @@
       "outcomeText": "拒絕：綜合分數偏低"
     },
     {
-      "rank": 40,
-      "symbol": "NVDA",
-      "name": "NVIDIA Corporation",
+      "rank": 38,
+      "symbol": "JNJ",
+      "name": "Johnson & Johnson",
       "sources": [
-        "watch",
-        "active"
+        "watch"
       ],
       "session": "2026-12-22",
-      "price": 134.85,
-      "changePct": -4.66,
-      "volume": 173049450,
+      "price": 254.42,
+      "changePct": 0,
+      "volume": 4979323,
       "scores": {
-        "scout": 67,
-        "news": 26,
-        "sentiment": 31,
-        "composite": 41
+        "scout": 40,
+        "news": 38,
+        "sentiment": 43,
+        "composite": 40
       },
       "decision": "skip",
       "action": "reject",
       "decisionText": "拒絕：綜合分數偏低",
       "riskPass": true,
-      "suggestedShares": 31,
-      "entry": 134.85,
-      "stop": 130.13,
-      "target": 143.35,
+      "suggestedShares": 16,
+      "entry": 254.42,
+      "stop": 245.52,
+      "target": 270.44,
       "reasons": [
-        "單日波動 ≥3%",
+        "波動較小",
+        "今日下跌",
+        "成交量尚可",
+        "利空關鍵字 ×1",
+        "幾乎平盤",
+        "新聞淨利空 -1",
+        "成交量偏高"
+      ],
+      "headlines": [
+        "Johnson & Johnson (JNJ) Stock Could Be 47% Below Fair Value Despite Myeloma Trial Data",
+        "What Is Johnson & Johnson (JNJ) Betting On With Its $1.1 Billion AI Cancer Deal?"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "拒絕：綜合分數偏低"
+    },
+    {
+      "rank": 39,
+      "symbol": "UNH",
+      "name": "UnitedHealth Group Incorporated",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-22",
+      "price": 344.11,
+      "changePct": -1.32,
+      "volume": 4694716,
+      "scores": {
+        "scout": 40,
+        "news": 38,
+        "sentiment": 40,
+        "composite": 39
+      },
+      "decision": "skip",
+      "action": "reject",
+      "decisionText": "拒絕：綜合分數偏低",
+      "riskPass": true,
+      "suggestedShares": 12,
+      "entry": 344.11,
+      "stop": 332.07,
+      "target": 365.78,
+      "reasons": [
+        "波動較小",
+        "今日下跌",
+        "成交量尚可",
+        "利空關鍵字 ×1",
+        "小幅下跌",
+        "新聞淨利空 -1",
+        "成交量偏高"
+      ],
+      "headlines": [
+        "UnitedHealth Group (UNH) Registers a Bigger Fall Than the Market: Important Facts to Note",
+        "Does Membership Cuts Change The Bull Case For UnitedHealth Group Stock (UNH)?"
+      ],
+      "outcome": "skipped",
+      "outcomeText": "拒絕：綜合分數偏低"
+    },
+    {
+      "rank": 40,
+      "symbol": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sources": [
+        "watch"
+      ],
+      "session": "2026-12-22",
+      "price": 289.92,
+      "changePct": -0.08,
+      "volume": 21951654,
+      "scores": {
+        "scout": 45,
+        "news": 26,
+        "sentiment": 41,
+        "composite": 37
+      },
+      "decision": "skip",
+      "action": "reject",
+      "decisionText": "拒絕：綜合分數偏低",
+      "riskPass": true,
+      "suggestedShares": 14,
+      "entry": 289.92,
+      "stop": 279.77,
+      "target": 308.19,
+      "reasons": [
+        "波動較小",
         "今日下跌",
         "成交量較大",
-        "利空關鍵字 ×2",
-        "大幅下跌",
+        "利多關鍵字 ×1",
+        "利空關鍵字 ×3",
+        "幾乎平盤",
         "新聞淨利空 -2",
         "成交量明顯放大"
       ],
       "headlines": [
-        "Nvidia's Credit Rating Downgraded by S&P Global Ratings Over Executive Oversight Deficiencies",
-        "If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following"
+        "5 Most Valuable Companies in the World Right Now",
+        "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits"
       ],
       "outcome": "skipped",
       "outcomeText": "拒絕：綜合分數偏低"
     }
   ],
-  "lastRankingAt": "2026-12-22T20:59:16.404Z",
+  "lastRankingAt": "2026-12-22T23:54:47.929Z",
   "stats": {
     "closedCount": 41,
     "wins": 18,
@@ -3396,8 +3389,8 @@
     "breakeven": 0,
     "winRate": 0.43902439024390244,
     "realizedPnl": 470.47,
-    "equity": 10417.52,
+    "equity": 10420.48,
     "cash": 9.43,
-    "totalReturn": 0.041752000000000046
+    "totalReturn": 0.04204799999999995
   }
 }
