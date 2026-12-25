@@ -13,18 +13,18 @@
   "equity": 10470.55,
   "marketSession": "2026-12-24",
   "lastRun": {
-    "at": "2026-12-24T23:39:41.179Z",
-    "taipei": "2026/12/25（週五） 07:39",
-    "status": "ok",
+    "at": "2026-12-25T01:22:48.570Z",
+    "taipei": "2026/12/25（週五） 09:22",
+    "status": "skipped",
     "mode": "auto",
-    "reason": "已更新 2026-12-24 的模擬帳本。",
+    "reason": "今日（2026-12-24）行情尚未更新，最後交易日 2026-12-23，不開新倉。",
     "marketSession": "2026-12-24",
     "clock": "session",
     "probed": "SPY",
-    "durationMs": 5824,
+    "durationMs": 1076,
     "opened": [],
     "closed": [],
-    "scanned": 40,
+    "scanned": 0,
     "failed": []
   },
   "nextRuns": [
@@ -72,7 +72,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 141.83,
-      "lastPriceTime": "2026-12-24T23:39:41.179Z",
+      "lastPriceTime": "2026-12-25T01:22:48.570Z",
       "daysHeld": 6
     },
     {
@@ -99,7 +99,7 @@
         "成交量偏高"
       ],
       "lastPrice": 19.05,
-      "lastPriceTime": "2026-12-24T23:39:41.179Z",
+      "lastPriceTime": "2026-12-25T01:22:48.570Z",
       "daysHeld": 3
     },
     {
@@ -125,7 +125,7 @@
         "新聞淨利多 +2"
       ],
       "lastPrice": 22.5,
-      "lastPriceTime": "2026-12-24T23:39:41.179Z",
+      "lastPriceTime": "2026-12-25T01:22:48.570Z",
       "daysHeld": 3
     },
     {
@@ -152,7 +152,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 5.17,
-      "lastPriceTime": "2026-12-24T23:39:41.179Z",
+      "lastPriceTime": "2026-12-25T01:22:48.570Z",
       "daysHeld": 0
     }
   ],
@@ -1844,6 +1844,13 @@
     {
       "t": "2026-12-24T23:39:41.179Z",
       "taipei": "2026/12/25（週五） 07:39",
+      "session": "2026-12-24",
+      "equity": 10470.55,
+      "cash": 3.62
+    },
+    {
+      "t": "2026-12-25T01:22:48.570Z",
+      "taipei": "2026/12/25（週五） 09:22",
       "session": "2026-12-24",
       "equity": 10470.55,
       "cash": 3.62
