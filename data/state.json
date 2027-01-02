@@ -13,15 +13,15 @@
   "equity": 10013.12,
   "marketSession": "2026-12-31",
   "lastRun": {
-    "at": "2027-01-01T21:47:45.184Z",
-    "taipei": "2027/01/02（週六） 05:47",
+    "at": "2027-01-02T00:51:48.336Z",
+    "taipei": "2027/01/02（週六） 08:51",
     "status": "skipped",
     "mode": "auto",
     "reason": "美股假日休市（2027-01-01），不開新倉。仍會檢查既有持倉的停損、目標與到期。",
     "marketSession": "2026-12-31",
     "clock": "holiday",
     "probed": "SPY",
-    "durationMs": 1571,
+    "durationMs": 1963,
     "opened": [],
     "closed": [],
     "scanned": 0,
@@ -72,7 +72,7 @@
         "成交量偏高"
       ],
       "lastPrice": 18.52,
-      "lastPriceTime": "2027-01-01T21:47:45.184Z",
+      "lastPriceTime": "2027-01-02T00:51:48.336Z",
       "daysHeld": 7
     },
     {
@@ -99,7 +99,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 14.34,
-      "lastPriceTime": "2027-01-01T21:47:45.184Z",
+      "lastPriceTime": "2027-01-02T00:51:48.336Z",
       "daysHeld": 1
     },
     {
@@ -126,7 +126,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 20.44,
-      "lastPriceTime": "2027-01-01T21:47:45.184Z",
+      "lastPriceTime": "2027-01-02T00:51:48.336Z",
       "daysHeld": 0
     },
     {
@@ -153,7 +153,7 @@
         "成交量明顯放大"
       ],
       "lastPrice": 7.19,
-      "lastPriceTime": "2027-01-01T21:47:45.184Z",
+      "lastPriceTime": "2027-01-02T00:51:48.336Z",
       "daysHeld": 0
     }
   ],
@@ -2107,6 +2107,13 @@
     {
       "t": "2027-01-01T21:47:45.184Z",
       "taipei": "2027/01/02（週六） 05:47",
+      "session": "2026-12-31",
+      "equity": 10013.12,
+      "cash": 1.69
+    },
+    {
+      "t": "2027-01-02T00:51:48.336Z",
+      "taipei": "2027/01/02（週六） 08:51",
       "session": "2026-12-31",
       "equity": 10013.12,
       "cash": 1.69
